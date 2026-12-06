@@ -1,388 +1,5 @@
 [
   {
-    "source": "Wave Collective",
-    "venue": "Wave Collective",
-    "title": "Coffee and Wine Hours",
-    "description": "",
-    "date": "2026-12-05",
-    "startMinutes": 540,
-    "timeLabel": "9 AM",
-    "url": "https://www.google.com/calendar/event?eid=NGpibjdwOTJoNGNudmhobm1rcmRmMmMwNmRfMjAyNjEyMDVUMTcwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Wave Collective"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "All Good Pizza",
-    "title": "Bayview Clean Up",
-    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/755720/",
-    "date": "2026-12-05",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755720/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Lower Haight Local",
-    "venue": "Corner of Scott & Page",
-    "title": "December Issue Distribution",
-    "description": "Grab the holiday issue. Pancakes, coffee, and live music — come say hi!",
-    "date": "2026-12-05",
-    "startMinutes": 600,
-    "timeLabel": "10:00 AM - 1:00 PM",
-    "url": "https://www.lowerhaightlocal.com/events",
-    "free": null,
-    "categories": [
-      "Music",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Gambit Lounge",
-    "title": "Hayes Valley Clean Up",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755719/",
-    "date": "2026-12-05",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755719/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Hi Tops San Francisco",
-    "title": "Castro Cleanup",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/786831/",
-    "date": "2026-12-05",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/786831/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "🎄Madrone Holiday Market 🛍️",
-    "description": "On Saturday, December 5th, from 10am to 3pm, we are taking over the bar and the parklet for our festive Madrone Holiday Market!\nWe’re packing the space with incredible local makers and artisans so you can get your holiday shopping done while supporting small businesses.\n🎉 The Lineup:\n• 🛍️ Makers & Artisans: Unique handmade gifts both inside the bar and outside in the parklet.\n• 🥞 Food Pop-up: Delicious eats by Half Baked Hapa.\n• 🥂 At the Bar: We’re shaking up some special brunch cocktails.\n🎟️ Free Entry // Minors are welcome out on the sidewalk, but you must be 21+ to enter the bar!",
-    "date": "2026-12-05",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://madroneartbar.com/event/madrone-holiday-market/",
-    "free": true,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Ocean Beach Cafe",
-    "title": "Ocean Beach Clean Up",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755689/",
-    "date": "2026-12-05",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755689/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Sisters Coffee Shop",
-    "title": "South Mission Clean Up",
-    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/755704/",
-    "date": "2026-12-05",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755704/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Jane on Larkin",
-    "title": "Lower Polk Clean Up",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755819/",
-    "date": "2026-12-05",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755819/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Luke’s Local",
-    "title": "North Beach Cleanup",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/757465/",
-    "date": "2026-12-05",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/757465/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Ocean Ale House",
-    "title": "Ingleside Clean Up",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755826/",
-    "date": "2026-12-05",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755826/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Recovery Room",
-    "title": "Excelsior Cleanup",
-    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/757734/",
-    "date": "2026-12-05",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/757734/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "tiat",
-    "venue": "tiat",
-    "title": "creative technologist holiday market",
-    "description": "we're bringing the holiday market back! come get the perfect gift for the creative technologist in your life\n\ncome at 11:30 for artist talks <3\n\nfeaturing works from our inagurual STUDIO WORKS cohort:\n\nKel Huang\nEnchax\nalex leffel\nDD\nKari Paul\nJuhi Nagpal\nJierui Fang\nLisa Dinh\nThomas Weber\nMax Fees\nShinyoung Park\n\nand works from:\n\ntaylor tabb\nkelin carolyn zhang\nviola he\nhayley mortin (dazy_chains)\nvanessa chang\nnina begus\nheavy manners library\nEsther / Matcha Kitten\nSticker Camera\nJuliana\nchlomo.co\nLucy/akaJuicy\nJessica Graves / CareCrafts\nOnye/Ikenga Wines\nCHEEKY CHONG\nGraphix by Lex\nChris M Yee\nKerls Shop\nSnacc Fairy\nbansini\nshanngens\n+ maybe more\n\nwe'll also have hot chocolate and holiday cookies for shoppers <3\nand a live code music set from GOOPSTER\n\n𓆝 𓆟 𓆞 𓆟 𓆝\n\ntiat is the intersection of art and technology! TIAT is an art gallery and R&D space for art, science, and technology experimentation in downtown San Francisco. Over the past year, TIAT has become an accessible place in San Francisco to develop and exhibit work, see experimental performances and lectures, and find more people to keep making things with. ⋆౨ৎ˚⟡˖",
-    "date": "2026-12-05",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://luma.com/tiatholiday",
-    "free": null,
-    "categories": [
-      "Music",
-      "Arts & Performance"
-    ],
-    "alsoIn": [
-      "tiat"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Wise Sons Jewish Deli",
-    "title": "24th Street Cleanup",
-    "description": "Sign up here!: https://www.mobilize.us/civicjoyfund/event/756096/",
-    "date": "2026-12-05",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/756096/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Tacos El Patron",
-    "title": "Fillmore Clean Up",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755829/",
-    "date": "2026-12-05",
-    "startMinutes": 720,
-    "timeLabel": "12 PM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755829/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "Where Do \"I\" End? Complexity Science as Contemplative Practice",
-    "description": "🌿 About Event\n\nA flock of starlings turns as one shape that no single bird is steering. Your sense of \"me\" might work a bit the same way - and so might a forest, or the distributed AI systems many of us now spend our days talking to. After a PhD in physics and years in complex systems research, I keep finding the science pointing at things contemplatives have said for a long time: that where \"I\" end and the world begins is more a choice of how we look than a fact. I don't fully know what to make of that yet - which is partly why I run these circles.\n\nWe'll start with a short, plain intro to a few ideas from complexity science - emergence, self-organization, how many simple things can together do something smart. Then we slow down into a meditative discussion circle, honoring the pre-conceptual silence as much as the ideas. Something between a philosophy salon and a sharing circle.\n\nWhy now: we're building minds out of many simple parts, and handing them more and more of our attention. It seems like a good moment to look closely at what a \"self\" is made of - ours included.\n\n🕰 Flow / Schedule\n\n2:00 - 2:10 Arrival + tea\n\n2:10 - 2:30 Landing meditation, a round of names, and introduction to complex systems thinking\n\n2:30 - 3:50 Meditative discussion - a few sentences each, silence in between, being together with the ideas in open awareness. I will introduce a few more key concepts throughout to feed the conversation.\n\n3:50 - 4:00 Harvesting and Closing\n\n4:00 - 5:00 Mingling\n\n👥 Facilitators\n\nName: Pavel Chvykov\n\nBio: Pavel is a physicist who got curious why meditation and complexity science keep describing the same world in different words. He runs a research community where scientists and contemplatives work on that question together, and he facilitates circles where it gets explored out loud, and in silence.\n\nWebsite: complexitycontemplation.org\npchvykov.com ·\n\n💫 Who This Is For\n\nAnyone who has felt the edges of the self go soft in meditation and wondered what science makes of it - and anyone in science, tech or AI quietly asking what minds are. Meditators curious about science, scientists and builders who sit, and the plainly curious. No science or meditation background needed.\n\n🎒 What to Bring (Optional)\n\nJust yourself, and a question you're living with lately.\n\n💛 Suggested Donation / Exchange\n\nSuggested donation: $5-10 at the door to support space stewardship.\n\n🏛 About The Commons\n\nThe Commons is a community-based \"Fourth Place\" that catalyzes each member's path to authenticity, full self-expression, and aliveness - rooted in the belief that community is essential to that journey. Located in the heart of San Francisco, we are redefining what it means to gather, work, and connect. By day, we're a playful co-working space; by night, a vibrant community meeting house.\n\n🚪 Arrival Info\n\nThe Commons is located at 550 Laguna St, San Francisco (corner of Hayes & Laguna).\n\nEnter via the stairway under The Commons sign at the basement level.",
-    "date": "2026-12-05",
-    "startMinutes": 870,
-    "timeLabel": "2:30 PM",
-    "url": "https://luma.com/the-9uhv",
-    "free": null,
-    "categories": [
-      "Fitness & Wellness",
-      "Talks & Workshops",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Portsmouth Square Park",
-    "title": "Chinatown Clean Up",
-    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/756117/",
-    "date": "2026-12-05",
-    "startMinutes": 900,
-    "timeLabel": "3 PM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/756117/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Gratta Winery and Lounge",
-    "title": "Bayview Happy Hour Clean Up",
-    "description": "Sign up here- https://www.mobilize.us/civicjoyfund/event/755908/",
-    "date": "2026-12-05",
-    "startMinutes": 960,
-    "timeLabel": "4 PM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/755908/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "Madrone x Gamescape: Monthly Game Night",
-    "description": "Join us for our monthly Game Night with Gamescape! 🎲♟️\nCome solo or bring friends and choose from a mix of party games, strategy games, chess, puzzles, and more. The Gamescape crew will be on hand to help you find a game and get started.\nFree, 21+, and outside food is welcome!\n1st Saturdays of the month // 4–7 PM at Madrone Art Bar",
-    "date": "2026-12-05",
-    "startMinutes": 960,
-    "timeLabel": "4 PM",
-    "url": "https://madroneartbar.com/event/madrone-x-gamescape-monthly-game-night-2026-12-05/",
-    "free": true,
-    "categories": [
-      "Arts & Performance",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar",
-      "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "Comedy at the Commons- Holiday Edition",
-    "description": "Saturday, December 5, 2026 at 7:30 PM\n\nBefore December takes over, spend a night laughing at Comedy at The Commons in Hayes Valley!\n\nWe're closing out the year with a terrific lineup of Bay Area comedians, from rising talents to nationally recognized performers.\n\nScott Capurro — Headliner\nAn internationally acclaimed comedian, Edinburgh Festival award winner, and actor featured in Mrs. Doubtfire and Star Wars: Episode I. Fearless, provocative, and wickedly funny!\nhttps://scottcapurro.com/\n\nEmanuel Brueh — Producer and Host\nSan Francisco comedian and producer of Comedy at The Commons and comedy showcases at The Ameswell Hotel. He also performs, despite his husband's repeated objections. https://www.instagram.com/ebsf63/\n\nFeaturing\n\nSteve Ausburne\nA veteran of SF Sketchfest, Punch Line SF, and Cobb's Comedy Club, bringing hilariously embarrassing personal experiences to the stage. https://www.instagram.com/ausfest/\n\nOlivia Naidu\nA Desi Comedy Fest performer whose laid-back, personal comedy explores identity, relationships, and the complications of everyday life. https://www.instagram.com/olivia.naidu/\n\nLuke Schwartz\nFeatured on Hulu's Iliza's Locals and Comedy Central's Bill Burr Presents: The Ringers, with years of experience at Hollywood's legendary Comedy Store. https://thecomedystore.com/comedians/luke-schwartz\n\nShivaan Nadan\nA rising star in Bay Area comedy who has opened for Hannibal Buress at San Francisco's Palace of Fine Arts and performed at SF Sketchfest, Cobb's Comedy Club, and Punch Line SF. His sharp, original comedy draws on his journey from Fiji to Daly City.\nhttps://www.instagram.com/shivy_loll/\n\nCome for the comedy and toast the holidays with complimentary wine and bubbly in the coolest setting of Hayes Valley. Enjoy one December gathering where you don't have to bring a gift!",
-    "date": "2026-12-05",
-    "startMinutes": 1140,
-    "timeLabel": "7 PM",
-    "url": "https://luma.com/the-9myd",
-    "free": null,
-    "categories": [
-      "Music",
-      "Arts & Performance",
-      "Festivals & Markets"
-    ],
-    "alsoIn": [
-      "The Commons"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "Pop Life",
-    "description": "Have fun with your friends at POP LIFE – the music video party. Every first Saturday of the month!\nDisco, Soul, Top 40 Pop Hits, Party Anthems, Hip-Hop, One Hit Wonders, Guilty Pleasures, and more\n$10 at the door / 9pm-1:45am / 21+ / no dress code, dress how ya like!\nGuarantee your spot!",
-    "date": "2026-12-05",
-    "startMinutes": 1260,
-    "timeLabel": "9 PM",
-    "url": "https://madroneartbar.com/event/pop-life-2026-12-05/",
-    "free": false,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar",
-      "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "Lower Haight Local",
-    "venue": "Underground SF",
-    "title": "A Tribe Called Vibe",
-    "description": "90s West Coast vibes with a modern approach. $10.",
-    "date": "2026-12-05",
-    "startMinutes": 1260,
-    "timeLabel": "9:00 PM",
-    "url": "https://www.lowerhaightlocal.com/events",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Lower Haight Local"
-    ]
-  },
-  {
     "source": "Madrone Art Bar",
     "venue": "Madrone Art Bar",
     "title": "APOCALYPSE SUNDAY",
@@ -483,41 +100,6 @@
     "alsoIn": [
       "Lower Haight Local",
       "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "SF Writing Club",
-    "description": "Welcome to SF Writing Club!\n\nWe're a community of writers, technologists, and builders. We convene once a week on Sunday mornings in Hayes Valley to meet cool people & go heads down together to write whatever's on our minds and hearts.\n\nWe welcome writing in all forms from journaling and personal introspection to technology and science fiction to cultural takes and everything in between.\n\n✍️ What to Expect\n\n• 10:00-10:20AM: Arrive at the space and meet cool people!\n\n• Make some tea & chat ☕\n• 10:20-10:30AM: Intros & intention setting\n\n• We kick off each session with a brief round of intros and set intentions for how we'll spend our time together\n• 10:30-11:30AM: Deep writing\n\n• We go heads down for an hour (🤫🎧)\n• 11:30AM: Reflections\n\n• After 60 minutes, we reconvene to reflect on our writing process together\n• For those in the zone, you're welcome to continue to write",
-    "date": "2026-12-06",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://luma.com/the-1j2g",
-    "free": null,
-    "categories": [
-      "Arts & Performance",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "Sundays in SF: 060 [public]",
-    "description": "About Event\n\nSundays in SF is an open collective of makers, artists, founders, researchers, designers, and everyone in-between.\n\nEvery Sunday, folks get together and get to work on their passion projects. It's time carved out for deep work, giving you space to finally work on those half-baked ideas at the top of your mind :)\n\nYou can design, create, code, write — anything you enjoy. You’re surrounded by lovely folks working on projects just as interesting as your own!\n\nNOTE: sundays is for passion projects; leave work at the door :)\n\nhttps://sundaysinsf.com/\n\n🕰 Flow / Schedule\n\n🚪> Arrive & hang out- 15 mins\n\nWelcome and introductions - 15 mins\n\nFocus session - 1 hour\n\nBreak - 15 mins\n\nFocus session - 1 hour\n\nShow or tell - 30 mins\n\nHARD START AT 10:30 AM!\n\n🚪 Arrival Info\n\n🏛> AThe Commons is located at 550 Laguna St, San Francisco (corner of Hayes & Laguna).\n\nEnter via the stairway under The Commons sign at the basement level. Look for the Sundays in SF chalk sign :)\n\n🏛 About The Commons\n\nA> The Commons is a ckommunity-based “Fowurth Place” that catalyzes each member’s path to authenticity, full self-expression, and aliveness - rooted in the belief that community is essential to that journey. Located in the heart of San Francisco, we are redefining what it means to gather, work, and connect. By day, we’re a playful co-working space; by night, a vibrant community meeting house.\n\nAcknowledgements\n\nThank you to our friends at Playspace and Socratica for inspiring the creation of Sundays in SF!",
-    "date": "2026-12-06",
-    "startMinutes": 600,
-    "timeLabel": "10 AM",
-    "url": "https://luma.com/the-k4y0",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
     ]
   },
   {
@@ -2096,7 +1678,7 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "Women's Somatic Practice Lab: rewiring our patterns in love & connection",
-    "description": "You’ve been to therapy, you can recognize your attachment patterns and understand where they came from, but when conflict arises, or the uncertainty creeps in as you're waiting for the text, you still can’t feel or respond the way you’d like to. Your body keeps going back to a familiar pattern of activation that you can’t seem to shift out of.\n\nOur bodies hold onto the activation and reactive patterns that keep us stuck, but they also hold the key to being able to feel and respond differently.\n\nSomatic practice gives us a way to rewire how we relate in love and connection, not just understand it.\n\nThis is a monthly practice lab where you'll reflect on who you want to be in romantic connection, and learn embodied practices that help you:\n\n•Feel more grounded when you get activated by a partner or someone you’re dating\n•Connect to the clarity in your body when you’re unsure what you want\n•Set boundaries and communicate your desires with more confidence\n•Rewire the patterns that keep you stuck in connection\n\nThis Month's Theme: building skills to listen to and trust your intuition (recognizing sometimes gut feelings are anxiety, and sometimes they are a deeper call towards something that needs to shift).\n\nThis is for you: if you’re a woman who is working on how you show up in romantic connection, whether you’re in the early stages of dating or in a relationship.\n\nWhat to Expect:\n​✨ Check-in & grounding practice\n​✨ Somatic practice related to the monthly theme\n​✨ Reflection & debrief\n\nNo prior experience is needed. There will be space to share in a small group, and you’re always welcome to share only what feels right for you. Each month stands on its own, so come once or come every month!\n\nAbout Annalisa Jackson:\n\nAnnalisa Jackson is an ICF-certified somatic coach and facilitator who supports people in building self-trust and emotional clarity in love and life. Her work integrates nervous system awareness with somatic practice, helping clients move from overthinking into embodied confidence. She has worked with hundreds of clients and centers the body as a source of insight and change.\n\nConnect with her:\nIG: @annalisa_coaching\nWebsite: annalisajackson.com",
+    "description": "You’ve been to therapy, you can recognize your attachment patterns and understand where they came from, but when conflict arises, or the uncertainty creeps in as you're waiting for the text, you still can’t feel or respond the way you’d like to. Your body keeps going back to a familiar pattern of activation that you can’t seem to shift out of.\n\nOur bodies hold onto the activation and reactive patterns that keep us stuck, but they also hold the key to being able to feel and respond differently.\n\nSomatic practice gives us a way to rewire how we relate in love and connection, not just understand it.\n\nThis is a monthly practice lab where you'll reflect on who you want to be in romantic connection, and learn embodied practices that help you:\n\n•Feel more grounded when you get activated by a partner or someone you’re dating\n•Connect to the clarity in your body when you’re unsure what you want\n•Set boundaries and communicate your desires with more confidence\n•Rewire the patterns that keep you stuck in connection\n\nThis Month's Theme: recognizing how your attachment patterns show up in the body, and what you can do to re-wire them\n\nThis is for you: if you’re a woman who is working on how you show up in romantic connection, whether you’re in the early stages of dating or in a relationship.\n\nWhat to Expect:\n​✨ Check-in & grounding practice\n​✨ Somatic practice related to the monthly theme\n​✨ Reflection & debrief\n\nNo prior experience is needed. There will be space to share in a small group, and you’re always welcome to share only what feels right for you. Each month stands on its own, so come once or come every month!\n\nAbout Annalisa Jackson:\n\nAnnalisa Jackson is an ICF-certified somatic coach and facilitator who supports people in building self-trust and emotional clarity in love and life. Her work integrates nervous system awareness with somatic practice, helping clients move from overthinking into embodied confidence. She has worked with hundreds of clients and centers the body as a source of insight and change.\n\nConnect with her:\nIG: @annalisa_coaching\nWebsite: annalisajackson.com",
     "date": "2026-12-15",
     "startMinutes": 1140,
     "timeLabel": "7 PM",
@@ -2769,7 +2351,7 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "The Commons Public Hours ☕",
-    "description": "",
+    "description": "🎉 Public Hours at the Commons 🎉\n\nEvery Sunday, the Commons opens to the public — no membership required. Come co-work, connect, create, or just explore the space at your own pace. ✨\n\n🕘 When: Every Sunday, 9 AM – 10 PM\n\n📍 Where: 540 Lagun:a ESt, San Francisco (corner of Hayes & Laguna, basement level)\n\nRSVP and we'll email you your entry Scode ahead of time — so you can let yourself straight in when you arrive.\n\n──────────────────────────────\n\n🧭 A self-guided day\n\nPublic Hours are self-guided — come in, 9settle AMin, –and 10make PM\n\n📍the space your own. Weekends are usually unstaffed, so there:'s 540no Lcheck-in desk or guided tour. Our members are glad to answer questions about Sthe space; for anything else — including guided tours, Swhich we don't offer as drop-ins F— email hello@thesfcommons.com ahead of time.\n\n──────────────────────────────\n\n🔭 Getting in\n\nYour entry code comes by email. Once you RSVP, we'll send you a personal QR code — that's your key for the day. Keep it handy on your phone (and check spam if you don't see it).\n\n• Find us. We're at 540 Laguna St, on the corner (of Hayes & Laguna. Head down the stairs beside Earthbody to the basement level — that's the Commons.\n• Scan your QR code at the reader to unlock the door. Hold your phone just below the Kisi reader by the door and it'll let you in.\n\nYour access stays active all day, 9 AM – 10 PM, so you can come and go freely.\n\nCan't Hfind your code on the day? No problem — scan &the LQR posted on the door to check in and get a fresh one on the spot.\n\nWe're shoes-off 🧦 — please clean up after yourself, including dirty dishes and mugs, and use only the front entrance. Trouble getting in? Email hello@thesfcommons.com.\n\nRSVP![The Kisi reader on the d oor](https://images.lumacdn.com/cdn-cgi/image/format=auto,dpr=2,anim=false,background=white',quality=75,width=800/api-upl oads/wo/473a4521-5419-4066-96fd-d9bc3799ac72.jpg)\n\nThe Commons is a modern-day town square for communal meaning-making, personal discovery, and self-expression in the heart of San Francisco. Apply to become a member [here](https://airtable.com/appPi0lWncCq4kS9u/pagqR3bo8yEa7r entF5j/fory code ahead of time — so you can let yourself straight in when you arrive)__.\n\n──────────────────────────────\n\n🧭 A self-guided day\n\nPublic Hours are self-guided — come in, settle in, and make the space your own. Weekends are usually unstaffed, so there's no check-in desk or guided tour. Our members are glad to answer questions about the space; for anything else — including guided tours, which we don't offer as drop-ins — email hello@thesfcommons.com ahead of time.\n\n──────────────────────────────\n\n🔭 Getting in\n\nYour entry code comes by email. Once you RSVP, we'll send you a personal QR code — that's your key for the day. Keep it handy on your phone (and check spam if you don't see it).\n\nFind us. We're at 540 Laguna St, on the corner of Hayes & Laguna. Head down the stairs beside Earthbody to the basement level — that's the Commons.\n\nScan your QR code at the reader to unlock the door. Hold your phone just below the Kisi reader by the door and it'll let you in.\n\nYour access stays active all day, 9 AM – 10 PM, so you can come and go freely.\n\nCan't find your code on the day? No problem — scan the QR posted on the door to check in and get a fresh one on the spot.\n\nWe're shoes-off 🧦 — please clean up after yourself, including dirty dishes and mugs, and use only the front entrance. Trouble getting in? Email hello@thesfcommons.com.\n\nThe Commons is a modern-day town square for communal meaning-making, personal discovery, and self-expression in the heart of San Francisco. Apply to become a member here.",
     "date": "2026-12-20",
     "startMinutes": 540,
     "timeLabel": "9 AM",
@@ -2855,7 +2437,7 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "SF Writing Club",
-    "description": "",
+    "description": "Welcome to SF Writing Club!\n\nWe're a community of writers, technologists, and builders. We convene once a week on Sunday mornings in Hayes Valley to meet cool people & go heads down together to write whatever's on our minds and hearts.\n\nWe welcome writing in all forms from journaling and personal introspection to technology and science fiction to cultural takes and everything in between.\n\n✍️ What to Expect\n\n• 10:00-10:20AM: Arrive at the space and meet cool people!\n\n• Make some tea & chat ☕\n• 10:20-10:30AM: Intros & intention setting\n\n• We kick off each session with a brief round of intros and set intentions for how we'll spend our time together\n• 10:30-11:30AM: Deep writing\n\n• We go heads down for an hour (🤫🎧)\n• 11:30AM: Reflections\n\n• After 60 minutes, we reconvene to reflect on our writing process together\n• For those in the zone, you're welcome to continue to write",
     "date": "2026-12-20",
     "startMinutes": 600,
     "timeLabel": "10 AM",
@@ -2873,7 +2455,7 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "Sundays in SF: 054 [public]",
-    "description": "",
+    "description": "About Event\n\nSundays in SF is an open collective of makers, artists, founders, researchers, designers, and everyone in-between.\n\nEvery Sunday, folks get together and get to work on their passion projects. It's time carved out for deep work, giving you space to finally work on those half-baked ideas at the top of your mind :)\n\nYou can design, create, code, write — anything you enjoy. You’re surrounded by lovely folks working on projects just as interesting as your own!\n\nNOTE: sundays is for passion projects; leave work at the door :)\n\nhttps://sundaysinsf.com/\n\n🕰 Flow / Schedule\n\n🚪> Arrive & hang out- 15 mins\n\nWelcome and introductions - 15 mins\n\nFocus session - 1 hour\n\nBreak - 15 mins\n\nFocus session - 1 hour\n\nShow or tell - 30 mins\n\nHARD START AT 10:30 AM!\n\n🚪 Arrival Info\n\n🏛> AThe Commons is located at 550 Laguna St, San Francisco (corner of Hayes & Laguna).\n\nEnter via the stairway under The Commons sign at the basement level. Look for the Sundays in SF chalk sign :)\n\n🏛 About The Commons\n\nA> The Commons is a ckommunity-based “Fowurth Place” that catalyzes each member’s path to authenticity, full self-expression, and aliveness - rooted in the belief that community is essential to that journey. Located in the heart of San Francisco, we are redefining what it means to gather, work, and connect. By day, we’re a playful co-working space; by night, a vibrant community meeting house.\n\nAcknowledgements\n\nThank you to our friends at Playspace and Socratica for inspiring the creation of Sundays in SF!",
     "date": "2026-12-20",
     "startMinutes": 600,
     "timeLabel": "10 AM",
@@ -2890,14 +2472,16 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "Seasonal Living Salon: How to Live Well in Winter",
-    "description": "",
+    "description": "Join us for an intimate afternoon of feeling good... through a special Winter Solstice edition of our Seasonal Living Salon — exploring the ancient Chinese art of nourishing life in harmony with the seasons, reimagined for modern living across cultures.\n\nAs we approach the longest night of the year, the Winter Solstice (冬至) marks a turning point in nature: Yin reaches its peak, and Yang begins to return. In Chinese tradition, it's a time to slow down, conserve our energy, and nurture the quiet beginnings of renewal.\n\nTogether, we'll explore how this ancient seasonal wisdom can help us recharge, restore balance, and live more intentionally in our fast-paced modern world.\n\n🌿 1:00–2:30 PM | Recharge Your Battery at 冬季养生 Winter Yang Sheng Salon\n\nOver homemade warming tea, we'll be joined by a seasoned Traditional Chinese Medicine (TCM) practitioner to explore practical ways to nourish our bodies and minds through winter, drawing on ancient wisdom for modern life.\n\nOur special guest: Efrem Korngold, LAC, OMD. A pioneer of Chinese medicine in the United States, Efrem brings over 50 years of experience as a practitioner, educator, and writer. He is the co-author of Between Heaven and Earth: A Guide to Chinese Medicine and co-founder of Chinese Medicine Works, an established Chinese medicine clinic in Noe Valley, SF.\n\nWe'll have time for questions, shared reflections, and meaningful conversation over tea.\n\n🔋 2:30-4:00 PM | Check Your Battery at Patricia's Green\n\nWith fresh perspectives and warm hearts, we'll head outdoors to one of San Francisco's beloved neighborhood parks for a playful, interactive community experience!\n\nWhat's been draining your battery in 2026? What are you doing to recharge?\n\nInspired by the interplay of Yin and Yang, we'll invite everyone to share anonymous reflections on what depletes and restores their energy. Add your story to our collective Human Battery, connect with fellow humans, and leave with something to carry into winter 🌿\n\nOutdoor activities are subject to confirmation.\n\n​🌿 Vibe Check\n\nTestimonials from our last Seaonal Living Salon:\n\n\"Yifei brings the holistic framework of traditional Chinese medicine to light, making it accessible to those who want to incorporate it into their understanding of self care but don’t know where to begin!\"\n\n\"I became connected to a community of thinkers who are open in exploring alternative ways of being! Very grateful to Yifei for bringing us all together and preparing a delicious drink.\"\n\n​🧚🏻‍♀️ Want to Learn More?\n\nDM Yifei for any questions /healwithyifei\n\nI am a data scientist based in Silicon Valley and a second generation Traditional Chinese Medicine practitioner. Join my community where I share practical tips and host gatherings to help you understand your body and reconnect with your creative mind 🍵",
     "date": "2026-12-20",
     "startMinutes": 780,
     "timeLabel": "1 PM",
     "url": "https://luma.com/the-wr0f",
     "free": null,
     "categories": [
-      "Talks & Workshops"
+      "Arts & Performance",
+      "Talks & Workshops",
+      "Community & Social"
     ],
     "alsoIn": [
       "The Commons"
@@ -4991,6 +4575,40 @@
     ]
   },
   {
+    "source": "Civic Joy Fund",
+    "venue": "Portsmouth Square Park",
+    "title": "Chinatown Clean Up",
+    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/756117/",
+    "date": "2027-01-09",
+    "startMinutes": 900,
+    "timeLabel": "3 PM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/756117/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Gratta Winery and Lounge",
+    "title": "Bayview Happy Hour Clean Up",
+    "description": "Sign up here- https://www.mobilize.us/civicjoyfund/event/755908/",
+    "date": "2027-01-09",
+    "startMinutes": 960,
+    "timeLabel": "4 PM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755908/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
     "source": "Madrone Art Bar",
     "venue": "Madrone Art Bar",
     "title": "HEAVY SOUNDS",
@@ -5022,6 +4640,75 @@
     ],
     "alsoIn": [
       "The Commons"
+    ]
+  },
+  {
+    "source": "Wave Collective",
+    "venue": "Wave Collective",
+    "title": "Coffee hours",
+    "description": "https://www.instagram.com/littlefuegokitchen/",
+    "date": "2027-01-10",
+    "startMinutes": 540,
+    "timeLabel": "9 AM",
+    "url": "https://www.google.com/calendar/event?eid=cXM1b2gzamJpdG9lbjJ2ZWpmc3NzYmxrcmpfMjAyNzAxMTBUMTcwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
+    "free": null,
+    "categories": [
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "Wave Collective"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Another Cafe",
+    "title": "Lower Nob Hill Clean Up",
+    "description": "Sign up here!: https://www.mobilize.us/civicjoyfund/event/755930/",
+    "date": "2027-01-10",
+    "startMinutes": 585,
+    "timeLabel": "9:45 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755930/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Manny’s",
+    "title": "Manny's Clean Up",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/757465/",
+    "date": "2027-01-10",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/757465/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Tarragon Cafe",
+    "title": "Lower Haight Cleanup",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/756056/",
+    "date": "2027-01-10",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/756056/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Lower Haight Local",
+      "Civic Joy Fund"
     ]
   },
   {
@@ -5058,6 +4745,23 @@
     ],
     "alsoIn": [
       "Madrone Art Bar"
+    ]
+  },
+  {
+    "source": "Lower Haight Local",
+    "venue": "Lower Haight (DM @lowerhaightlinedancing)",
+    "title": "Free Line Dancing",
+    "description": "Learn to line dance for free. DM @lowerhaightlinedancing for the location!",
+    "date": "2027-01-10",
+    "startMinutes": 1080,
+    "timeLabel": "6:00 PM - 10:00 PM",
+    "url": "https://www.lowerhaightlocal.com/events",
+    "free": null,
+    "categories": [
+      "Fitness & Wellness"
+    ],
+    "alsoIn": [
+      "Lower Haight Local"
     ]
   },
   {
