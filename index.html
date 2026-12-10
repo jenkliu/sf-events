@@ -183,7 +183,6 @@
   .detail p { margin: 0 0 12px; font-size: 13.5px; color: var(--ink); max-width: 62ch; overflow-wrap: break-word; }
   .detail p.desc { white-space: pre-line; }
   .detail .noinfo { color: var(--ink-soft); font-style: italic; }
-  .detail .dupline { color: var(--warn); font-size: 12.5px; margin: -4px 0 12px; }
   .detail a.evlink { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; text-decoration: none; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); padding: 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
   .detail a.evlink:hover { background: color-mix(in srgb, var(--accent) 15%, var(--surface)); }
   .evrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -565,8 +564,6 @@
       const price = e.free === true ? `<span class="price-free">Free</span>`
                   : e.free === false ? `<span>Tickets</span>`
                   : "";
-      const isDup = e.alsoIn && e.alsoIn.length > 1;
-      const dupLine = isDup ? `<p class="dupline">Also listed by: ${esc(e.alsoIn.filter(s => s !== e.source).join(", "))}</p>` : "";
       const body = e.description
         ? `<p class="desc">${esc(e.description)}</p>`
         : `<p class="noinfo">No description available from this source &mdash; see the event page for details.</p>`;
@@ -594,7 +591,6 @@
         <div class="detail" id="${e._id}-d" ${isOpen ? "" : "hidden"}>
           ${timeDetail}
           ${body}
-          ${dupLine}
           <div class="evrow">
             ${e.url ? `<a class="evlink" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Event page ${LINKICON}</a>` : ""}
             <span class="evsrc">Source: ${esc(e.source)}</span>
