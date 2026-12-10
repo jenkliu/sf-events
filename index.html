@@ -108,12 +108,14 @@
   .pickdate-input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; border: 0; padding: 0; -webkit-appearance: none; }
   .pickdate-wrap.is-set .pickdate-input { pointer-events: none; }
 
-  /* The panel slides open by animating its single grid row from 0fr to 1fr,
-     which tracks the content's real height (display: none can't animate).
-     The negative margin cancels the parent's 12px gap while closed, and
-     visibility keeps the hidden chips out of the tab order. */
-  .more-filters { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .25s ease, margin-top .25s ease, opacity .2s ease, visibility 0s linear 0s; }
-  .more-inner { display: flex; flex-direction: column; gap: 12px; min-height: 0; overflow: hidden; }
+  /* The panel slides open by animating its height (display: none can't
+     animate). JS sets the height in pixels for the length of the slide and
+     clears it afterwards; pixel heights animate in every browser, unlike the
+     grid-template-rows 0fr/1fr trick, which iOS Safari doesn't reliably
+     transition. The negative margin cancels the parent's 12px gap while
+     closed, and visibility keeps the hidden chips out of the tab order. */
+  .more-filters { overflow: hidden; transition: height .25s ease, margin-top .25s ease, opacity .2s ease, visibility 0s linear 0s; }
+  .more-inner { display: flex; flex-direction: column; gap: 12px; }
   .more-toggle { display: inline-flex; align-items: center; gap: 7px; font: inherit; font-size: 12.5px; font-weight: 500; align-self: flex-start; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .more-toggle:active { transform: translateY(1px); }
   .more-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -125,7 +127,7 @@
 
   /* Keep the header short enough that the list is visible: category and
      source both fold into "More filters". */
-  .filters:not(.more-open) .more-filters { grid-template-rows: 0fr; margin-top: -12px; opacity: 0; visibility: hidden; transition: grid-template-rows .25s ease, margin-top .25s ease, opacity .2s ease, visibility 0s linear .25s; }
+  .filters:not(.more-open) .more-filters { height: 0; margin-top: -12px; opacity: 0; visibility: hidden; transition: height .25s ease, margin-top .25s ease, opacity .2s ease, visibility 0s linear .25s; }
   @media (prefers-reduced-motion: reduce) { .more-filters, .filters:not(.more-open) .more-filters { transition: none; } }
 
   @media (max-width: 640px) {
@@ -390,9 +392,26 @@
   const moreToggleEl = document.getElementById("moreToggle");
   const moreCountEl = document.getElementById("moreCount");
 
+  const moreFiltersEl = document.getElementById("moreFilters");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  // Slide from the panel's current height (so a tap mid-slide reverses
+  // smoothly) to its content height or 0, then hand height back to CSS:
+  // auto while open, so chips can rewrap; 0 from the closed rule.
+  moreFiltersEl.addEventListener("transitionend", e => {
+    if (e.target === moreFiltersEl && e.propertyName === "height") moreFiltersEl.style.height = "";
+  });
+
   moreToggleEl.addEventListener("click", () => {
     const open = !filtersEl.classList.contains("more-open");
+    const from = moreFiltersEl.getBoundingClientRect().height;
     filtersEl.classList.toggle("more-open", open);
+    if (!reduceMotion.matches) {
+      const to = open ? moreFiltersEl.scrollHeight : 0;
+      moreFiltersEl.style.height = from + "px";
+      moreFiltersEl.getBoundingClientRect(); // commit the start height
+      moreFiltersEl.style.height = to + "px";
+    }
     moreToggleEl.setAttribute("aria-expanded", open);
     moreToggleEl.querySelector(".mf-label").textContent = open ? "Fewer filters" : "More filters";
   });
