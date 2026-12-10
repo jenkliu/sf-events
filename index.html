@@ -441,7 +441,7 @@
     const same = state.dateRange && state.dateRange.key === key;
     state.dateRange = (same && toggle) ? null : { key, min: iso, max: iso };
     syncDateUI();
-    render();
+    applyFilters();
   }
 
   // Reached only via keyboard (Enter/Space on the focused button) or, once a
@@ -451,7 +451,7 @@
     if (pickBtnEl.getAttribute("aria-pressed") === "true") {
       state.dateRange = null;
       syncDateUI();
-      render();
+      applyFilters();
       return;
     }
     // Forward the activation to the input, which isn't the click's real
@@ -496,6 +496,14 @@
   const emptyEl = document.getElementById("empty");
   const countEl = document.getElementById("count");
   const resetEl = document.getElementById("reset");
+
+  // A filter change replaces the list, so start the reader at its top rather
+  // than leaving them partway down a list that no longer exists. Instant, not
+  // smooth: the old scroll position means nothing for the new results.
+  function applyFilters() {
+    render();
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }
 
   function render() {
     const shown = EVENTS.filter(match);
@@ -624,7 +632,7 @@
       b.addEventListener("click", () => {
         state.cats.has(name) ? state.cats.delete(name) : state.cats.add(name);
         b.setAttribute("aria-pressed", state.cats.has(name));
-        render();
+        applyFilters();
       });
       chipWrap.appendChild(b);
     });
@@ -643,7 +651,7 @@
       b.addEventListener("click", () => {
         state.src = (state.src === k) ? null : k;
         document.querySelectorAll("#srcChips .chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.src === state.src));
-        render();
+        applyFilters();
       });
       srcWrap.appendChild(b);
     });
@@ -653,7 +661,7 @@
       document.querySelectorAll("#catChips .chip").forEach(c => c.setAttribute("aria-pressed", state.cats.has(c.dataset.cat)));
       document.querySelectorAll("#srcChips .chip").forEach(c => c.setAttribute("aria-pressed", "false"));
       syncDateUI();
-      render();
+      applyFilters();
     });
 
     syncDateUI();
