@@ -1,109 +1,5 @@
 [
   {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "Josh Gelfand",
-    "description": "6:30pm-8:30pm Josh Gelfand on Piano\nPlaying all the songs from your one friend’s favorite playlist, and some of the ones from yours.",
-    "date": "2026-12-11",
-    "startMinutes": -1,
-    "timeLabel": "All day",
-    "url": "https://madroneartbar.com/event/josh-gelfand-26/2026-12-11/",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Fillmore Street & O'Farrell Street",
-    "title": "Fillmore After Dark Night Market",
-    "description": "Join us for a festive Holiday Night Market featuring live music, a variety of vendors, magical Kids Wonderland and so much more TBA!",
-    "date": "2026-12-11",
-    "startMinutes": 960,
-    "timeLabel": "4 PM",
-    "url": "https://www.eventbrite.com/e/fillmore-after-dark-night-market-sf-blues-bites-bingo-rsvp-for-free-tickets-1988574870970",
-    "free": null,
-    "categories": [
-      "Music",
-      "Festivals & Markets"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Richmond Republic Draught House",
-    "title": "Clement St Cleanup",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/756136/",
-    "date": "2026-12-11",
-    "startMinutes": 960,
-    "timeLabel": "4 PM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/756136/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Taraval Street & 22nd Avenue",
-    "title": "Holidays on Taraval",
-    "description": "Click here for more details!",
-    "date": "2026-12-11",
-    "startMinutes": 960,
-    "timeLabel": "4 PM",
-    "url": "https://sunsetmercantilesf.com/holidaysontaraval/",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Civic Joy Fund",
-    "venue": "Mission Street & Ocean Avenue",
-    "title": "Excelsior Night Market",
-    "description": "From the E Excelsior Night Market means free community fun the second Saturday of the month from 5pm -10pm. RSVP for upcoming events or apply to be a vendor or entertainer. Follow us on Instagram at @fromtheesf",
-    "date": "2026-12-11",
-    "startMinutes": 990,
-    "timeLabel": "4:30 PM",
-    "url": "https://www.fromtheesf.com/",
-    "free": null,
-    "categories": [
-      "Festivals & Markets",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "Hella Cheese",
-    "description": "2nd Fridays at Madrone\nDJ GORDO AND GUESTS\nPLAYING CHEESY AND/OR GUILTY PLEASURES FROM ALL GENRES & ALL ERAS\n$10 at 9:30PM\nGuarantee your spot!",
-    "date": "2026-12-11",
-    "startMinutes": 1290,
-    "timeLabel": "9:30 PM",
-    "url": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2026-12-11/",
-    "free": false,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
     "source": "Wave Collective",
     "venue": "Wave Collective",
     "title": "Coffee and Wine Hours",
@@ -274,24 +170,6 @@
     ]
   },
   {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "We Should Hang",
-    "description": "We know you are more than your AI-generated LinkedIn summary.\n\nAI can write your bio. It can’t show up and make friends for you. Yet. Please don’t send your agent.\n\nBeyond the Bio is an intentional gathering for real conversations, guided breathwork, and connection beyond your job title.\n\nWe’ll thoughtfully match you with a small group based on shared interests and what brings you here giving you space to move beyond introductions and meet people you’d love to see again.\n\nExpect guided conversations, a breathwork and meditation session, and coffee & mocktails to sip as you connect with your group. Come curious, come as yourself, and leave with a little more breathing room and the beginnings of new friendships.\n\nCome solo or bring a friend. No polished elevator pitch required.",
-    "date": "2026-12-12",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://luma.com/the-99jg",
-    "free": null,
-    "categories": [
-      "Fitness & Wellness",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
-    ]
-  },
-  {
     "source": "Civic Joy Fund",
     "venue": "Wise Sons Jewish Deli",
     "title": "24th Street Cleanup",
@@ -340,23 +218,6 @@
     ],
     "alsoIn": [
       "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "The Faight",
-    "venue": "The Faight",
-    "title": "Sips & Sweaters",
-    "description": "Sunday Rose and First Principles are bringing botanical lattes, cold brew, treats and shopping to The Faight on Saturday, December 12, from 2–6 pm. Music starts at 3 pm with @yoyogurt_dj, @couch_caroline and @dr__whale. The first 100 tickets are free and the next 100 are $5. RSVP on Partiful.",
-    "date": "2026-12-12",
-    "startMinutes": 840,
-    "timeLabel": "2 PM",
-    "url": "https://partiful.com/e/KfSZF9cmt7kSso4vuGQN?c=aRtfEqHM",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "The Faight"
     ]
   },
   {
@@ -425,41 +286,6 @@
     ],
     "alsoIn": [
       "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "The Faight",
-    "venue": "The Faight",
-    "title": "Natural Orbit Sound System with Tide Swing",
-    "description": "Natural Orbit Sound System is joined by Tide Swing’s r.downstairs and daizz for a night of dub-informed dance music at The Faight. Saturday, December 12, 7–11pm.",
-    "date": "2026-12-12",
-    "startMinutes": 1140,
-    "timeLabel": "7 PM",
-    "url": "https://www.eventbrite.com/e/natural-orbit-sound-system-with-tide-swing-tickets-2005563124293",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "The Faight",
-      "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "Wave Collective",
-    "venue": "Wave Collective",
-    "title": "Wine Hours",
-    "description": "",
-    "date": "2026-12-12",
-    "startMinutes": 1200,
-    "timeLabel": "8 PM",
-    "url": "https://www.google.com/calendar/event?eid=NnE1anM2ajhiOTV0cXBmNGwwNzRiNjdvNnFfMjAyNjEyMTJUMTYwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Wave Collective"
     ]
   },
   {
@@ -809,6 +635,25 @@
     ]
   },
   {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Faight Lounge: Open Mic & Creative Lounge w/ Sapiens",
+    "description": "Sapiens Creative Lounge joins The Faight's Tuesday Open Mic for a year-end evening of art and live performances. Draw and sketch downstairs while enjoying a structured open mic, or head upstairs for a more social creative space with light music and food available for purchase. Featured artist Daniel Bondi shares his artistic journey and the story behind The Faight.\n\nTuesday, December 15, 5–11pm. Doors and open mic sign-ups at 5pm. $5 suggested donation at the door.\nThe Faight Collective, 475 Haight St, San Francisco.",
+    "date": "2026-12-15",
+    "startMinutes": 1020,
+    "timeLabel": "5 PM",
+    "url": "https://www.eventbrite.com/e/the-faight-lounge-open-mic-creative-lounge-w-sapiens-tickets-2006449049118?aff=oddtdtcreator",
+    "free": null,
+    "categories": [
+      "Music",
+      "Arts & Performance",
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
     "source": "Lower Haight Local",
     "venue": "The Faight",
     "title": "Open Mic at The Faight",
@@ -878,22 +723,19 @@
     ]
   },
   {
-    "source": "The Faight",
+    "source": "Lower Haight Local",
     "venue": "The Faight",
-    "title": "The Faight Lounge: Open Mic & Creative Lounge w/ Sapiens",
-    "description": "Sapiens Creative Lounge joins The Faight's Tuesday Open Mic for a year-end evening of art and live performances. Draw and sketch downstairs while enjoying a structured open mic, or head upstairs for a more social creative space with light music and food available for purchase. Featured artist Daniel Bondi shares his artistic journey and the story behind The Faight.\n\nTuesday, December 15, 7–11pm. Arrive before 7:30pm; open mic sign-ups begin at 7pm. $5 suggested donation at the door.\nThe Faight Collective, 475 Haight St, San Francisco.",
+    "title": "Sapiens: Creative Lounge + Open Mic",
+    "description": "An evening for making things and sharing them. Free with RSVP.",
     "date": "2026-12-15",
     "startMinutes": 1140,
-    "timeLabel": "7 PM",
-    "url": "https://www.eventbrite.com/e/the-faight-lounge-open-mic-creative-lounge-w-sapiens-tickets-2006449049118?aff=oddtdtcreator",
+    "timeLabel": "7:00 PM - 11:00 PM",
+    "url": "https://www.lowerhaightlocal.com/events",
     "free": null,
     "categories": [
-      "Music",
-      "Arts & Performance",
       "Community & Social"
     ],
     "alsoIn": [
-      "The Faight",
       "Lower Haight Local"
     ]
   },
@@ -4415,6 +4257,244 @@
     ],
     "alsoIn": [
       "Madrone Art Bar"
+    ]
+  },
+  {
+    "source": "Wave Collective",
+    "venue": "Wave Collective",
+    "title": "Coffee and Wine Hours",
+    "description": "",
+    "date": "2027-01-16",
+    "startMinutes": 540,
+    "timeLabel": "9 AM",
+    "url": "https://www.google.com/calendar/event?eid=NGpibjdwOTJoNGNudmhobm1rcmRmMmMwNmRfMjAyNzAxMTZUMTcwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
+    "free": null,
+    "categories": [
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "Wave Collective"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "All Good Pizza",
+    "title": "Bayview Clean Up",
+    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/755720/",
+    "date": "2027-01-16",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755720/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Gambit Lounge",
+    "title": "Hayes Valley Clean Up",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755719/",
+    "date": "2027-01-16",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755719/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Hi Tops San Francisco",
+    "title": "Castro Cleanup",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/786831/",
+    "date": "2027-01-16",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/786831/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Ocean Beach Cafe",
+    "title": "Ocean Beach Clean Up",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755689/",
+    "date": "2027-01-16",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755689/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Sisters Coffee Shop",
+    "title": "South Mission Clean Up",
+    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/755704/",
+    "date": "2027-01-16",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755704/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Jane on Larkin",
+    "title": "Lower Polk Clean Up",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755819/",
+    "date": "2027-01-16",
+    "startMinutes": 660,
+    "timeLabel": "11 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755819/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Luke’s Local",
+    "title": "North Beach Cleanup",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/757465/",
+    "date": "2027-01-16",
+    "startMinutes": 660,
+    "timeLabel": "11 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/757465/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Ocean Ale House",
+    "title": "Ingleside Clean Up",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755826/",
+    "date": "2027-01-16",
+    "startMinutes": 660,
+    "timeLabel": "11 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755826/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Recovery Room",
+    "title": "Excelsior Cleanup",
+    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/757734/",
+    "date": "2027-01-16",
+    "startMinutes": 660,
+    "timeLabel": "11 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/757734/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Wise Sons Jewish Deli",
+    "title": "24th Street Cleanup",
+    "description": "Sign up here!: https://www.mobilize.us/civicjoyfund/event/756096/",
+    "date": "2027-01-16",
+    "startMinutes": 660,
+    "timeLabel": "11 AM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/756096/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Tacos El Patron",
+    "title": "Fillmore Clean Up",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/755829/",
+    "date": "2027-01-16",
+    "startMinutes": 720,
+    "timeLabel": "12 PM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755829/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Portsmouth Square Park",
+    "title": "Chinatown Clean Up",
+    "description": "Sign up here - https://www.mobilize.us/civicjoyfund/event/756117/",
+    "date": "2027-01-16",
+    "startMinutes": 900,
+    "timeLabel": "3 PM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/756117/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "Gratta Winery and Lounge",
+    "title": "Bayview Happy Hour Clean Up",
+    "description": "Sign up here- https://www.mobilize.us/civicjoyfund/event/755908/",
+    "date": "2027-01-16",
+    "startMinutes": 960,
+    "timeLabel": "4 PM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/755908/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
     ]
   },
   {
