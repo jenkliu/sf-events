@@ -1,143 +1,5 @@
 [
   {
-    "source": "Civic Joy Fund",
-    "venue": "Richmond Republic Draught House",
-    "title": "Clement St Cleanup",
-    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/756136/",
-    "date": "2026-12-18",
-    "startMinutes": 960,
-    "timeLabel": "4 PM",
-    "url": "https://www.mobilize.us/civicjoyfund/event/756136/",
-    "free": null,
-    "categories": [
-      "Volunteering & Civic"
-    ],
-    "alsoIn": [
-      "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "Wave Collective",
-    "venue": "Wave Collective",
-    "title": "GMZ: DJ and Wine Fridays @Wave",
-    "description": "Join us every 3rd Friday for tunes by GMZ, one of Wave's resident DJs!",
-    "date": "2026-12-18",
-    "startMinutes": 1020,
-    "timeLabel": "5 PM",
-    "url": "https://www.google.com/calendar/event?eid=NGhwb3M3NTZoazNvanJqMjBydTlxODlrbjRfMjAyNjEyMTlUMDEwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Wave Collective"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "Real Social Connections - Holiday edition",
-    "description": "🌿 Description\n\nBeyond small talk, social scripts, and the pressure to be a certain way.\n\nAn evening of movement, playfulness, authentic relating, and meaningful conversation in a trauma-informed space.\n\nThe holidays can be a beautiful time of celebration and togetherness. But for many of us, they can also bring up feelings of loneliness, disconnection, or the sense that we don't quite belong.\n\nWhether you're surrounded by people or spending the holidays on your own, this gathering is an opportunity to slow down, be yourself, and experience genuine human connection.\n\n🌿 About this gathering\n\nMeaningful connection rarely happens by accident. It tends to emerge when we feel safe enough to slow down, be ourselves, and meet one another with curiosity.\n\nThis gathering is an invitation to explore what helps genuine connection emerge—not by performing, saying the “right” thing, or following a script, but by creating the conditions where we can be more present, playful, and authentic with ourselves and others.\n\nThrough movement, somatic awareness, playful exercises, and guided conversations, we'll experiment with different ways of connecting while honoring everyone's own pace.\n\nMy hope is that you'll leave feeling a little more connected to yourself, a little closer to the people around you, and maybe even with a new friend or two.\n\nAnd perhaps, as the year comes to a close, with a little more warmth, belonging, and connection to carry into the holidays.\n\n🕰 Flow / Schedule\n\n6:00 – 6:15 Arrival & settling in\n\n6:15– 6:30 Welcome & agreements\n\n6:30 – 9:15 Connection exploration\n\n9:15 – 9:30 Closing circle\n\n9:30 – 10:00 Stay, mingle & continue connecting\n\n👥 Facilitator\n\nSimone Giacometti is a somatic practitioner, psychedelic integration guide, and facilitator passionate about helping people heal, grow, and connect more deeply with themselves and others.\n\nOriginally trained as a scientist, Simone spent years working at the intersection of biology, technology, and program management before transitioning into healing work. Today, he supports people through one-on-one sessions that weave together trauma-informed healing, somatic practices, inner exploration, and psychedelic integration work to help people reconnect with themselves and grow into greater authenticity.\n\nHis group facilitation draws on somatics, authentic relating, nervous system awareness, and play to create spaces where people can slow down, be themselves, and feel more at home with others. (This gathering is fully substance-free and centered on movement, conversation, and connection.)\n\nLearn more about Simone and his work at healwithsimone.com\n\n💫 Who This Is For\n\nThis gathering is for anyone who longs for more genuine connection. It’s especially for people who sometimes struggle to connect, fit in, or feel like they truly belong; for those who appreciate a slower pace when getting to know others; and for anyone curious about moving beyond small talk, social performance, or the feeling that they need to say the “right” thing or show up in a certain way.\n\nRather than trying to “get connection right,” we’ll explore what naturally allows connection to emerge—through presence, play, movement, and authentic conversation.\n\nWhether you're outgoing, introverted, or somewhere in between, you'll be invited to participate at your own pace. No previous experience is needed: just come as you are.\n\n🏛 About The Commons\n\nThe Commons is a community-based \"Fourth Place\" that catalyzes each member's path to authenticity, full self-expression, and aliveness - rooted in the belief that community is essential to that journey. Located in the heart of San Francisco, we are redefining what it means to gather, work, and connect. By day, we're a playful co-working space; by night, a vibrant community meeting house.\n\n🚪 Arrival Info\n\nThe Commons is located at 550 Laguna St, San Francisco (corner of Hayes & Laguna).\n\nEnter via the stairway under The Commons sign at the basement level.",
-    "date": "2026-12-18",
-    "startMinutes": 1080,
-    "timeLabel": "6 PM",
-    "url": "https://luma.com/the-nbef",
-    "free": null,
-    "categories": [
-      "Fitness & Wellness",
-      "Talks & Workshops",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
-    ]
-  },
-  {
-    "source": "Lower Haight Local",
-    "venue": "Underground SF",
-    "title": "PROX. with DJ CZ, Shaper, Héloïse & more",
-    "description": "Dub and psychedelia. $25.",
-    "date": "2026-12-18",
-    "startMinutes": 1080,
-    "timeLabel": "6:00 PM",
-    "url": "https://www.lowerhaightlocal.com/events",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "TWANG PEAKS",
-    "description": "Bluegrass, Swing & other S$*t\n6:30-8:30pm",
-    "date": "2026-12-18",
-    "startMinutes": 1110,
-    "timeLabel": "6:30 PM",
-    "url": "https://madroneartbar.com/event/twang-peaks-4/2026-12-18/",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "ADHD & Chill",
-    "description": "ADHD & Chill is a social group for folks with ADHD (formally diagnosed, self-diagnosed, or suspected).\n\nWe meet to connect and explore our common experiences and differences.\n\nTopics are driven by the group and have included habits, medication, relationships, creativity, therapy, and building a life that works with your brain and nervous system.\n\nThe vibe is chill (obviously). We share stories, compare notes, and share resources we’ve found helpful. Most importantly, we have fun and don't take things too seriously. Every gathering is a little different, shaped by whatever people bring into the room.\n\nFeel free to bring:\n\n• A snack\n• A friend\n• Questions or curiosities\n• A recent rant or embarrassing story\n\nFor folks who aren’t Commons members, we ask for a $5 contribution to help support the space. If cost would prevent you from coming, please send me a message.",
-    "date": "2026-12-18",
-    "startMinutes": 1110,
-    "timeLabel": "6:30 PM",
-    "url": "https://luma.com/the-u6up",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
-    ]
-  },
-  {
-    "source": "tiat",
-    "venue": "tiat",
-    "title": "Public Data Cultures",
-    "description": "Join us for an evening book talk on Public Data Cultures with Jonathan W. Y. Gray.\n\nThe book nurtures critical and creative engagements with public data as cultural material, medium of participation and as site of transnational politics.\n\nIt explores how activists, artists, journalists, and others work with public data as well as looking at how critical perspectives can make a difference in practice.\n\nAfter a short talk sharing projects and practices from the book, there will be a collective discussion moment and time to catch up with others interested in this area. Some discounted copies of the book will be available.\n\nJonathan W. Y. Gray (@jwyg) explores the roles digital data, methods and infrastructures in shaping how we know and live together. He is co-director of the Centre for Digital Culture and Reader in Critical Infrastructure Studies at King's College London. He is also co-founder of the Public Data Lab; research associate at the Digital Methods Initiative (University of Amsterdam) and the médialab (Sciences Po, Paris); and has taught with the School for Poetic Computation in NYC. More about his work can be found at jonathangray.org.",
-    "date": "2026-12-18",
-    "startMinutes": 1140,
-    "timeLabel": "7 PM",
-    "url": "https://luma.com/tiat-w8pi",
-    "free": null,
-    "categories": [
-      "Talks & Workshops"
-    ],
-    "alsoIn": [
-      "tiat"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "WILD CARD",
-    "description": "Ante up! DJs King Most and White Mike host a night of drinks and dancing, dealing out your favorite hip hop, funk and dance jams—including some unexpected gems. Music starts at 9pm. $10 cover at 9:30pm / 21 & up w/ID\nGuarantee your spot!",
-    "date": "2026-12-18",
-    "startMinutes": 1260,
-    "timeLabel": "9 PM",
-    "url": "https://madroneartbar.com/event/wild-card-2026-04-17-2026-12-18/",
-    "free": false,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
     "source": "Wave Collective",
     "venue": "Wave Collective",
     "title": "Coffee and Wine Hours",
@@ -322,24 +184,6 @@
     ],
     "alsoIn": [
       "Civic Joy Fund"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "Weekly New Founders Meetup: Welcome to SF",
-    "description": "A weekly Saturday morning meetup to welcome founders who just moved to San Francisco (or are about to). Come meet other new arrivals, swap tips on the city, and find your people. Casual and chill: no shilling, no pitches, just good conversation and new friends.\n\nAbout your host: I'm Dylan Zhang, founder and CEO of Pond AI. I'm a solo founder who raised a $7.5M seed round with 30+ angel investors, and I have a sizable user base. Before that I studied art, philosophy and engineering. I wanted to create a welcoming, peaceful spot for newcomers to SF, and this stays a nonprofit.\n\nApproval required, small group.\n\nPlease bring cash: we meet at a very antique, boutique cafe that only accepts cash.",
-    "date": "2026-12-19",
-    "startMinutes": 660,
-    "timeLabel": "11 AM",
-    "url": "https://luma.com/r6vokdtz",
-    "free": null,
-    "categories": [
-      "Arts & Performance",
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
     ]
   },
   {
@@ -605,7 +449,7 @@
   {
     "source": "The Commons",
     "venue": "The Commons",
-    "title": "Seasonal Living Salon with A TCM Legend: How to Live Well in Winter",
+    "title": "Seasonal Living Salon with Efrem Korngold: How to Live Well in Winter",
     "description": "Ancient Chinese believe that how we nourish ourselves during winter lays the foundation for our health in the year ahead. As we approach the longest night of the year, let’s explore longevity through the lens of Yin and Yang.\n\nPart I 🌿 1:00–2:30 PM | Recharge Your Battery at 冬季养生 Winter Yang Sheng Salon\n\nWinter Solstice (冬至) marks a turning point in nature: Yin reaches its peak, and Yang begins to return 冬至一阳生. Over homemade 豆枣枸杞养生茶 (a traditional Chinese winter wellness tea), we'll explore practical ways to nourish our bodies and minds, replenish our energy, and live in harmony with the rhythms of winter. The conversation will be led by Yifei, a Silicon Valley data scientist and second-generation Chinese medicine educator, joined by her special guest Efrem Korngold, LAc, OMD, a pioneer of Chinese medicine in the United States.\n\nEfrem brings over 50 years of experience as a practitioner, educator, and author. He played an instrumental role in the legalization of acupuncture in California and established the acupuncture curriculum at the San Francisco College of Acupuncture in 1980. His book, Between Heaven and Earth: A Guide to Chinese Medicine, has become a classic bridging Eastern healing traditions and Western understanding, translated into eight languages since its publication in 1991. He has taught at Chinese medicine schools across the United States and Europe and is the co-founder of Chinese Medicine Works, a longstanding Chinese medicine clinic in San Francisco.\n\nEfrem Korngold, LAc, OMD. I bet almost every TCM learner in the US has heard about his book. Released in 1991, it was a big deal introducing TCM to the western world, a now-classic in the field.\n\n• Taste — Arrive over a warm cup of homemade 豆枣枸杞养生茶. Efrem will also make limited amount of Ginseng tea, arrive on time for your cup!\n• Explore — Discover Chinese seasonal wisdom and practical insights into winter nourishment and longevity.\n• Exchange — Bring your own winter wisdom, curiosity, science, art, or lived experience into the conversation. All cultural perspectives are welcome.\n• Embody — Close with a simple practice to bring our attention back to the body.\n\nPart II 🔋 2:30-4:00 PM | Check Your Battery\n\nWith fresh perspectives and warm hearts, inspired by the interplay of Yin and Yang, we'll invite everyone to share anonymous reflections. Add your story to our collective Human Battery, connect with fellow humans, and leave with something to carry into winter.\n\n​🌿 Vibe Check\n\nConceptual video https://www.instagram.com/reel/DgtokQaB4cJ/\n\nTestimonials from our last Seaonal Living Salon:\n\n\"Yifei brings the holistic framework of traditional Chinese medicine to light, making it accessible to those who want to incorporate it into their understanding of self care but don’t know where to begin!\"\n\n\"I became connected to a community of thinkers who are open in exploring alternative ways of being! Very grateful to Yifei for bringing us all together and preparing a delicious drink.\"\n\n​🧚🏻‍♀️ Want to Learn More?\n\nYifei's holistic living community is a gathering place for curious minds and people exploring more intentional ways of living, with occasional appearances by seasoned Chinese medicine practitioners, local healers, health- and culture-focused artisans and vendors. Our aspiration is to cultivate a community where people can say: “I understand my body and its relationship with the world differently now. Through this deeper mind-body connection, I feel empowered to live intentionally and create a meaningful life.”\n\nOver tea, we bring ancient wisdom into conversation with modern science, diverse cultural traditions, art, movement, and lived experience. This is a place to notice, question, experience, and learn from one another.\n\nCome curious & thirsty!\n\n• Event calendar: https://luma.com/holisticwellness\n• Practical tips, inspiring stories, and community updates /healwithyifei\n• WhatsApp group (invite-only)",
     "date": "2026-12-20",
     "startMinutes": 780,
@@ -660,7 +504,7 @@
     "source": "tiat",
     "venue": "tiat",
     "title": "bye bye arc browser",
-    "description": "Sad to learn Arc is sunsetting? You are not alone!!!\n\nOn Tuesday, December 22, 2026, the browser so many of us genuinely loved will stop working for good. For a few years, Arc made the web feel personal and whimsical again. Colorful spaces, thin borders, easel, little arc, air traffic control, the boost and the zap… These features are what make us pitching it to every friend who glanced at our screen. We strongly feel that dragging it to the Trash alone on a Tuesday night feels wrong…\n\nSo we’re getting together the night before to give Arc a proper send-off!\n\nJoin us at HexHouse in Brooklyn or TIAT in San Francisco. Whether you’ve already switched browsers or you’re still wondering where to put a thousand open tabs, we’d love to hear what you’ll miss about Arc.\n\nMonday, December 21\nSan Francisco @tiat.place 6–9 PM PT, hosted by @Kay Zeng.\nBrooklyn @hexh0use 7–10 PM ET, hosted by @Yufeng Zhao.\n\na website to farewell arc is coming soon ; )",
+    "description": "Sad to learn Arc is sunsetting? You are not alone!!!\n\nOn Tuesday, December 22, 2026, the browser so many of us genuinely loved will stop working for good. For a few years, Arc made the web feel personal and whimsical again. Colorful spaces, thin borders, easel, little arc, air traffic control, the boost and the zap… These features are what make us pitching it to every friend who glanced at our screen. We strongly feel that dragging it to the Trash alone on a Tuesday night feels wrong…\n\nSo we’re getting together the night before to give Arc a proper send-off!\n\nJoin us at HexHouse in Brooklyn or TIAT in San Francisco. Whether you’ve already switched browsers or you’re still wondering where to put a thousand open tabs, we’d love to hear what you’ll miss about Arc.\n\nMonday, December 21\nSan Francisco @tiat.place 6–9 PM PT, hosted by @Kay Zeng.\nBrooklyn @hexh0use 7–10 PM ET, hosted by @Yufeng Zhao.\n\nvisit http://arcbrowser.rip/ for more info and leave a tribute",
     "date": "2026-12-21",
     "startMinutes": 1080,
     "timeLabel": "6 PM",
@@ -968,23 +812,6 @@
     ]
   },
   {
-    "source": "Wave Collective",
-    "venue": "Wave Collective",
-    "title": "Coffee and Wine Hours",
-    "description": "",
-    "date": "2026-12-26",
-    "startMinutes": 540,
-    "timeLabel": "9 AM",
-    "url": "https://www.google.com/calendar/event?eid=NGpibjdwOTJoNGNudmhobm1rcmRmMmMwNmRfMjAyNjEyMjZUMTcwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Wave Collective"
-    ]
-  },
-  {
     "source": "Civic Joy Fund",
     "venue": "All Good Pizza",
     "title": "Bayview Clean Up",
@@ -1275,23 +1102,6 @@
     ]
   },
   {
-    "source": "Wave Collective",
-    "venue": "Wave Collective",
-    "title": "Coffee hours",
-    "description": "https://www.instagram.com/littlefuegokitchen/",
-    "date": "2026-12-27",
-    "startMinutes": 540,
-    "timeLabel": "9 AM",
-    "url": "https://www.google.com/calendar/event?eid=cXM1b2gzamJpdG9lbjJ2ZWpmc3NzYmxrcmpfMjAyNjEyMjdUMTcwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Wave Collective"
-    ]
-  },
-  {
     "source": "Civic Joy Fund",
     "venue": "Another Cafe",
     "title": "Lower Nob Hill Clean Up",
@@ -1399,11 +1209,11 @@
     "source": "Madrone Art Bar",
     "venue": "Madrone Art Bar",
     "title": "Motown on Mondays",
-    "description": "It’s only Monday if you treat it like one! DJ Gordo Cabeza and weekly guests play originals, exclusive remixes and close relatives of your favorite Motown songs. The most talked about night in town! Starting at 7pm. Doors 4pm – 2am / 21 & up w/ID $5 cover after 8pm",
+    "description": "It’s only Monday if you treat it like one! DJ Gordo Cabeza and weekly guests play originals, exclusive remixes and close relatives of your favorite Motown songs. The most talked about night in town! Starting at 7pm. Doors 4pm – 2am / 21 & up w/ID $5 cover after 8pm\nGuarantee your spot!",
     "date": "2026-12-28",
     "startMinutes": 1140,
     "timeLabel": "7 PM",
-    "url": "https://madroneartbar.com/event/motown-on-mondays-79-2025-12-01-2026-04-27/2026-12-28/",
+    "url": "https://madroneartbar.com/event/motown-on-mondays-79-2025-12-01-2026-04-27-2026-12-28/",
     "free": false,
     "categories": [
       "Music"
@@ -1877,13 +1687,14 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "The Commons monthly picnic 🌱",
-    "description": "",
+    "description": "Every month, Commons members gather to practice one of humanity’s oldest (and most advanced) technologies: just hanging out\n\nWe’ll spread picnic blankets across Alamo Square, share snacks, and bring out lawn games. It’s a chance to drop in casually, meet new faces, and deepen old connections.\n\nAsks:\n\n• bring a lawn game, tarot deck, fav book, or snacks to share\n• +1s are welcome - so as long as they embody the Commons spirit of kindness, play, curiosity, and earnestness.\n\nAdditionally, we have a surprise live band performance going on at the latter half of the picnic!\n\nCome for the sunshine, stay for the serendipity. 🌳✨\n\nLOCATION: WE WILL ROUGHLY BE AROUND THE LOCATION OF THE YELLOW MAN BELOW👇",
     "date": "2027-01-02",
     "startMinutes": 720,
     "timeLabel": "12 PM",
     "url": "https://luma.com/the-axr7",
     "free": null,
     "categories": [
+      "Music",
       "Community & Social"
     ],
     "alsoIn": [
@@ -4123,6 +3934,40 @@
     ]
   },
   {
+    "source": "Civic Joy Fund",
+    "venue": "Richmond Republic Draught House",
+    "title": "Clement St Cleanup",
+    "description": "Sign up here: https://www.mobilize.us/civicjoyfund/event/756136/",
+    "date": "2027-01-22",
+    "startMinutes": 960,
+    "timeLabel": "4 PM",
+    "url": "https://www.mobilize.us/civicjoyfund/event/756136/",
+    "free": null,
+    "categories": [
+      "Volunteering & Civic"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
+    ]
+  },
+  {
+    "source": "Wave Collective",
+    "venue": "Wave Collective",
+    "title": "Sonrisa: DJ and Wine Fridays @Wave",
+    "description": "Join us every 4th Friday for tunes by Sonrisa, one of Wave's resident DJs!",
+    "date": "2027-01-22",
+    "startMinutes": 1020,
+    "timeLabel": "5 PM",
+    "url": "https://www.google.com/calendar/event?eid=NTN2N200YmFnMTAzNnBjZmMzcG5mNnU3cGFfMjAyNzAxMjNUMDEwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "Wave Collective"
+    ]
+  },
+  {
     "source": "The Commons",
     "venue": "The Commons",
     "title": "Somatic Breathwork Journey: Emotional Release, Clarity & Nervous System Reset",
@@ -4171,6 +4016,23 @@
     ],
     "alsoIn": [
       "The Commons"
+    ]
+  },
+  {
+    "source": "Wave Collective",
+    "venue": "Wave Collective",
+    "title": "Coffee and Wine Hours",
+    "description": "",
+    "date": "2027-01-23",
+    "startMinutes": 540,
+    "timeLabel": "9 AM",
+    "url": "https://www.google.com/calendar/event?eid=NGpibjdwOTJoNGNudmhobm1rcmRmMmMwNmRfMjAyNzAxMjNUMTcwMDAwWiBrNWJtbnZhNWkzMGxvMWlkOWtvdnJ2amM0Z0Bn",
+    "free": null,
+    "categories": [
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "Wave Collective"
     ]
   },
   {
@@ -5461,6 +5323,23 @@
     ],
     "alsoIn": [
       "tiat"
+    ]
+  },
+  {
+    "source": "The Commons",
+    "venue": "The Commons",
+    "title": "SF Indian Music Project Jam at The Commons",
+    "description": "",
+    "date": "2027-03-17",
+    "startMinutes": 1080,
+    "timeLabel": "6 PM",
+    "url": "https://luma.com/the-480i",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Commons"
     ]
   },
   {
