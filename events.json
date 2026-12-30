@@ -2,57 +2,6 @@
   {
     "source": "Madrone Art Bar",
     "venue": "Madrone Art Bar",
-    "title": "TWANGO",
-    "description": "6:30 to 8:30 PM\nLive music by Twango",
-    "date": "2026-12-29",
-    "startMinutes": 1110,
-    "timeLabel": "6:30 PM",
-    "url": "https://madroneartbar.com/event/twango-7/2026-12-29/",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "Lower Haight Local",
-    "venue": "Danny Coyle's",
-    "title": "Bar Bingo at Danny Coyle's",
-    "description": "Free bingo with prizes every round. Pub trivia at Mad Dog in the Fog, too.",
-    "date": "2026-12-29",
-    "startMinutes": 1140,
-    "timeLabel": "7:00 PM - 9:00 PM",
-    "url": "https://www.lowerhaightlocal.com/events",
-    "free": null,
-    "categories": [
-      "Community & Social"
-    ],
-    "alsoIn": [
-      "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "Karaoke",
-    "description": "KARAOKE\nWith host Lauren Yellow\nMusic starts at 9:30pm",
-    "date": "2026-12-29",
-    "startMinutes": 1290,
-    "timeLabel": "9:30 PM",
-    "url": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2026-12-29/",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
     "title": "Madrone Presents Fillmore Sessions",
     "description": "Madrone’s owner, Spike Krouse, hits the decks for a deep dive into the soul of Fillmore jazz 🎶\n6:30–8:30 PM\nExpect a rich blend of legendary cuts and hidden gems as he spins selections from the iconic Oscar Myers & The Fillmore Collection — from heavy hitters to rare, lesser-known bangers.",
     "date": "2026-12-30",
@@ -80,23 +29,6 @@
     "categories": [
       "Arts & Performance",
       "Community & Social"
-    ],
-    "alsoIn": [
-      "The Commons"
-    ]
-  },
-  {
-    "source": "The Commons",
-    "venue": "The Commons",
-    "title": "Soulmaxxing: Blindfolded Rumi",
-    "description": "We'll listen to a high quality recording of Rumi's poetry while wearing sleeping masks for deeper immersion.\n\nYou may or may not experience the following benefits:\n\n• nervous system regulation\n• relaxation\n• new perspective for 2027\n• soulmaxxing\n\nCome ON TIME! Latecommers will not be welcomed once we start the listening experience, so that we can preserve the container.\n\nHigh quality masks will be provided free of charge (washed after every use)",
-    "date": "2026-12-30",
-    "startMinutes": 1140,
-    "timeLabel": "7 PM",
-    "url": "https://luma.com/the-32wk",
-    "free": null,
-    "categories": [
-      "Arts & Performance"
     ],
     "alsoIn": [
       "The Commons"
@@ -900,15 +832,16 @@
   {
     "source": "Madrone Art Bar",
     "venue": "Madrone Art Bar",
-    "title": "Big Brain",
-    "description": "A lecture series and party for smarties.\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF",
+    "title": "Big Brain: Beyond CSI: What Bones Reveal About Life and Death",
+    "description": "🦴 What can a single bone tell you about a life, and a death?\n​Forensic anthropologists read stories in the skeleton, from who someone was to how they lived and, sometimes, how they died. It’s part science, part detective work, and a lot more hands-on than TV makes it look.\n​In this interactive lecture, biological anthropologist Amanda Feldman, who teaches forensic, biomedical, and life-course anthropology at San Francisco State University, San Jose State University, and Bay Area community colleges, introduces the field and what people in it actually do. She’ll show how the same skills apply in archaeology and the study of human evolution, and how experts tell human bones from animal ones.\n​Then it’s your turn, with a skeletal model trivia activity and a tour of the major bones of the body. You’ll learn what bones can reveal, how cause and manner of death are determined, and a few skeletal facts you’ll want to repeat at dinner. 💀\nHosted by Big Brain\n7pm-8:45pm\nAdvance tickets available at Big Brain SF",
     "date": "2027-01-06",
     "startMinutes": 1110,
     "timeLabel": "6:30 PM",
     "url": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-01-06/",
     "free": null,
     "categories": [
-      "Talks & Workshops"
+      "Talks & Workshops",
+      "Community & Social"
     ],
     "alsoIn": [
       "Madrone Art Bar"
@@ -1713,6 +1646,25 @@
     ]
   },
   {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "Bluegrass & Swing Night with The Sticky Thistles",
+    "description": "The Sticky Thistles are bringing live bluegrass to The Faight for a night of swing dancing with Lower Haight Line Dancing. Grab your boots and join us on the dance floor downstairs on Tuesday, January 12.\n\n6:30–10 PM • $17 plus ticketing fees • All ages\nThe Faight, 475 Haight St, San Francisco\n\nPoster art by Daniel Wing.",
+    "date": "2027-01-12",
+    "startMinutes": 1110,
+    "timeLabel": "6:30 PM",
+    "url": "https://www.eventbrite.com/e/bluegrass-swing-night-with-the-sticky-thistles-tickets-2008178714594",
+    "free": null,
+    "categories": [
+      "Music",
+      "Arts & Performance",
+      "Fitness & Wellness"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
     "source": "Lower Haight Local",
     "venue": "Danny Coyle's",
     "title": "Bar Bingo at Danny Coyle's",
@@ -1786,13 +1738,14 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "Write Night - SF Emerging Writers",
-    "description": "",
+    "description": "Join us for an evening of writing, productivity, and camaraderie at The Commons.\n\nWrite Night invites you to share a quiet hour of writing, followed by time to socialize and expand your artistic community. All forms of writing are welcome, from poetry and fiction to essays, blogs, and technical work.\n\n🕰️ Schedule\n\n• 6:30 PM: Arrive and socialize with your fellow writers\n• 6:55 PM Introduce yourself and share your goals for the evening\n• 7:00 PM: One hour of quiet writing time\n• 8:00 PM: Check in with the group and share progress\n• Afterward: Linger for conversation and informal social time\n\n💫 Who This Is For\n\n• Anyone who wants dedicated time to write\n• Writers of all experience levels who are looking to grow their community\n• People working on poetry, novels, short fiction, essays, blogs, technical papers, and more\n• Those who want low-pressure structure to help them finish projects\n\n🏛️ The Commons\n\nThe Commons is a civic hearth for personal becoming and creative actualization in San Francisco. Membership helps sustain the space and gives access to the weekly rhythm of rituals, workshops, salons, and shared creative life that make gatherings like this possible. If this feels like your kind of room, come by and see how it feels. Learn more or join us at thesfcommons.com or ask at the front desk.\n\n🚪 Arrival Info\n\nPlease enter at the 540 door and join us in Hogwarts Hall.",
     "date": "2027-01-13",
     "startMinutes": 1110,
     "timeLabel": "6:30 PM",
     "url": "https://luma.com/the-10se",
     "free": null,
     "categories": [
+      "Arts & Performance",
       "Community & Social"
     ],
     "alsoIn": [
@@ -1803,7 +1756,7 @@
     "source": "The Commons",
     "venue": "The Commons",
     "title": "The Thought Experiment Lab [Hold]",
-    "description": "",
+    "description": "This event is just a hold. RSVP for the actual event here: https://lu.ma/thoughtexperiments",
     "date": "2027-01-13",
     "startMinutes": 1110,
     "timeLabel": "6:30 PM",
@@ -1953,6 +1906,23 @@
     ],
     "alsoIn": [
       "The Commons"
+    ]
+  },
+  {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "Arguing with Strangers",
+    "description": "Is a hot dog a sandwich? You might have to defend the side you disagree with. At the San Francisco premiere of Arguing with Strangers, you’ll pair up with a stranger, get assigned a side, and make your case. The best matchups take the stage, and the crowd picks the winner.\n\nDoors at 6:30 PM. Debates start at 7 PM sharp and wrap at 9:30 PM. 21+ with valid ID.",
+    "date": "2027-01-14",
+    "startMinutes": 1110,
+    "timeLabel": "6:30 PM",
+    "url": "https://www.letsdofunthings.org/events/arguing-with-strangers-san-francisco-01-14-2027",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
     ]
   },
   {
@@ -2299,7 +2269,7 @@
     "source": "tiat",
     "venue": "tiat",
     "title": "SF Art Week: Gabriela Silva Myers-Lipton | Signals Carried",
-    "description": "For SF Art Week, we're pleased to present an artist talk with Gabriela Silva Myers-Lipton for her first solo show, Signals Carried at TIAT.\n\nAbout the Artist\n\nGabriela Silva Myers-Lipton (b. 2001, San Jose) is a painter based in San Francisco.\n\nHer practice is rooted in a fascination with the body’s internal systems and their ability to route information and energy.\n\nOur sensory highways are an unbiased judge, transmitting electrified data whether the experience is painful or pleasurable. Vomiting, orgasm, brain freeze… these moments are so intensely sensory, so embodied, that they verge on estrangement from the body. Sensation drowns out thought. These experiences are at the heart of Myers-Lipton’s practice.\n\nMyers-Lipton utilizes pixels as a method of dissecting reality, granting a clearer view of the intricate networks that support our daily life. Her works are painted on paper with acrylic paint, glitter, and glue. The works begin digitally, on a pixel grid. Then, she brings her compositions into the physical world by painting each square by hand.\n\nSignals Carried\n\nA neural signal and an electric pulse through a circuit board each carry information with matching efficiency… ache or delight, glitch or revelation, it all travels on the same current. This information translates into moments so intensely sensory that they verge on estrangement from the body, and feeling drowns out thought.\n\nSignals Carried approaches technological and biological forms of transmission. These paintings trace energetic pathways, somatic phenomena, and emotional surges, rendering transcendent states through sensory excess. In this glittering, electrified space, the body becomes both vessel and portal, a site where data and experience converge.\n\nhttps://www.tiat.place/exhibitions/signals-carried",
+    "description": "For SF Art Week, we're pleased to present an artist talk with Gabriela Silva Myers-Lipton for her first solo show, Signals Carried at TIAT.\n\nAbout the Artist\n\nGabriela Silva Myers-Lipton (b. 2001, San Jose) is a painter based in San Francisco.\n\nHer practice is rooted in a fascination with the body’s internal systems and their ability to route information and energy.\n\nMyers-Lipton utilizes pixels as a method of dissecting reality, granting a clearer view of the intricate networks that support our daily life. Her works are painted on paper with acrylic paint, glitter, and glue. The works begin digitally, on a pixel grid. Then, she brings her compositions into the physical world by painting each square by hand.\n\nhttps://www.tiat.place/exhibitions/signals-carried\n\nSignals Carried\n\nA neural signal and an electric pulse through a circuit board each carry information with matching efficiency… ache or delight, glitch or revelation, it all travels on the same current. This information translates into moments so intensely sensory that they verge on estrangement from the body, and feeling drowns out thought.\n\nSignals Carried approaches technological and biological forms of transmission. These paintings trace energetic pathways, somatic phenomena, and emotional surges, rendering transcendent states through sensory excess. In this glittering, electrified space, the body becomes both vessel and portal, a site where data and experience converge.",
     "date": "2027-01-16",
     "startMinutes": 1020,
     "timeLabel": "5 PM",
@@ -2345,6 +2315,23 @@
     ],
     "alsoIn": [
       "The Commons"
+    ]
+  },
+  {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "Date My Friend: Queer Night",
+    "description": "Got a friend everyone should meet? Apply to pitch them onstage at Date My Friend, or come cheer on the pitches and meet the singles afterward. Lower Haight Local hosts Queer Night downstairs at The Faight.\n\nDoors at 7 pm. Pitches and mingling from 8–11 pm. Register on Heylo, where you’ll also find the pitch application.\n\nThis night is for LGBTQ+ singles. If you’re partnered or outside the community, please come with a single queer friend. No harassment. Commercial or promotional photos and video require written consent.",
+    "date": "2027-01-16",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://heylo.com/invite/nWTFOhe3",
+    "free": null,
+    "categories": [
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "The Faight"
     ]
   },
   {
@@ -2472,6 +2459,23 @@
   {
     "source": "The Commons",
     "venue": "The Commons",
+    "title": "A Slow Party #LongeviTEA",
+    "description": "",
+    "date": "2027-01-17",
+    "startMinutes": 840,
+    "timeLabel": "2 PM",
+    "url": "https://luma.com/tea011727",
+    "free": null,
+    "categories": [
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "The Commons"
+    ]
+  },
+  {
+    "source": "The Commons",
+    "venue": "The Commons",
     "title": "Purpose Alignment Circle | Bernadette Lagman",
     "description": "",
     "date": "2027-01-17",
@@ -2542,7 +2546,7 @@
     "source": "tiat",
     "venue": "tiat",
     "title": "projection mapping workshop: fabric, mylar and frosted surfaces",
-    "description": "nele ponce (ecdysis.exp) builds immersive rooms out of light and soft materials: projection passing through organza, glowing on sheer fabric, scattering off mylar, catching on frosted surfaces. this hands-on workshop is an introduction to her approach to projection mapping, and you'll leave having made a piece with the people around you.\n\nyou'll learn just enough madmapper, the projection mapping software she uses in her installations, to put light where you want it. working in pairs with one projector, you'll map your first surfaces, then move freely between the materials to see how each one catches, diffuses, reflects and casts light. after that, pairs team up into small groups, and each group builds one shared piece across different materials and surfaces, adjusting to each other's light as it comes together. the night ends with a walkthrough of every group's piece.\n\nwhat you'll learn\n\n• how to map video onto surfaces in madmapper\n• how different materials change projected light\n• how to compose a projection piece with others, across different surfaces\n\ndetails\n\n• no experience needed\n• 24 people max. you'll work in pairs, one mini projector per pair, then in groups of about six\n• projectors and materials provided\n• bring a laptop (mac or windows) with the free madmapper demo installed: madmapper.com/download\n\ntickets\n\n• general: $115\n• pay it forward: $140. covers part of a $40 community seat for someone else.\n• a few community tickets at $40 are available for artists, students and anyone for whom cost is a barrier. apply here: https://forms.gle/8vKV1VEgNkGyVsTq6.",
+    "description": "nele ponce (ecdysis.exp) builds immersive rooms out of light and soft materials: projection passing through organza, glowing on sheer fabric, scattering off mylar, catching on frosted surfaces. this hands-on workshop is an introduction to her approach to projection mapping, and you'll leave having made a piece with the people around you.\n\nyou'll learn just enough madmapper, the projection mapping software she uses in her installations, to put light where you want it. working in pairs with one projector, you'll map your first surfaces, then move freely between the materials to see how each one catches, diffuses, reflects and casts light. after that, pairs team up into small groups, and each group builds one shared piece across different materials and surfaces, adjusting to each other's light as it comes together. the night ends with a walkthrough of every group's piece.\n\nwhat you'll learn\n\n• how to map video onto surfaces in madmapper\n• how different materials change projected light\n• how to compose a projection piece with others, across different surfaces\n\ndetails\n\n• no experience needed\n• 24 people max. you'll work in pairs, one mini projector per pair, then in groups of about six\n• projectors and materials provided\n• bring a laptop (mac or windows) with the free madmapper demo installed: madmapper.com/download\n\ntickets\n\n• general: $115\n• pay it forward: $140. covers part of a $40 community seat for someone else.\n• a few community tickets at $40 are available for artists, students and anyone for whom cost is a barrier. apply here: https://forms.gle/8vKV1VEgNkGyVsTq6.\n\nrefunds\n\n• full refund up to 7 days before class\n• 50% back 2–7 days before class\n• no refunds within 48 hours of class\n• got a spot off the waitlist? you can cancel for a full refund within 24 hours of being charged\n• to cancel, just email me",
     "date": "2027-01-18",
     "startMinutes": 1080,
     "timeLabel": "6 PM",
@@ -3591,6 +3595,23 @@
     ]
   },
   {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Faight Presents: Singer-Songwriter Showcase Vol. 1",
+    "description": "Eight songwriters, all acoustic, all original music. Nitty brings Sarai Schwartz, Dariya, Ryan Petigura, Nysi, Bamasyy, Kobe Mansubi, Maxwell Oaks and mypointofvieau downstairs at The Faight. Each artist gets a 20-minute set. Around 10 PM, all eight come back together to pass the guitar and trade songs for the final hour.\n\nDoors at 6:30 PM · Music 7–11 PM · $10 tickets · All ages",
+    "date": "2027-01-26",
+    "startMinutes": 1110,
+    "timeLabel": "6:30 PM",
+    "url": "https://www.eventbrite.com/e/the-faight-presents-singer-songwriter-showcase-vol-1-tickets-2008165245307",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
     "source": "Lower Haight Local",
     "venue": "Danny Coyle's",
     "title": "Bar Bingo at Danny Coyle's",
@@ -3605,23 +3626,6 @@
     ],
     "alsoIn": [
       "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "The Faight",
-    "venue": "The Faight",
-    "title": "The Faight Presents: Singer-Songwriter Showcase Vol. 1",
-    "description": "Eight songwriters, all acoustic, all original music. Nitty brings Sarai Schwartz, Dariya, Ryan Petigura, Nysi, Bamasyy, Kobe Mansubi, Maxwell Oaks and mypointofvieau downstairs at The Faight. Each artist gets a 20-minute set. Around 10 PM, all eight come back together to pass the guitar and trade songs for the final hour.\n\nDoors at 6:30 PM · Music 7–11 PM · $10 tickets · All ages",
-    "date": "2027-01-26",
-    "startMinutes": 1140,
-    "timeLabel": "7 PM",
-    "url": "https://www.eventbrite.com/e/the-faight-presents-singer-songwriter-showcase-vol-1-tickets-2008165245307",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "The Faight"
     ]
   },
   {
@@ -4175,12 +4179,12 @@
   {
     "source": "The Faight",
     "venue": "The Faight",
-    "title": "Senja: Spaces Album Release Party",
+    "title": "SENJA: Spaces Album Release Show",
     "description": "Senja celebrates the release of Spaces with a live set at The Faight on Saturday, January 30. From Dust, Zookey, and JSYN join the bill.\n\n7–11 PM · All ages\n$15 advance · $18 at the door\n475 Haight Street, San Francisco",
     "date": "2027-01-30",
     "startMinutes": 1140,
     "timeLabel": "7 PM",
-    "url": "https://www.eventbrite.com/e/senja-spaces-album-release-party-tickets-2007730577203",
+    "url": "https://www.eventbrite.com/e/senja-spaces-album-release-show-tickets-2007730577203",
     "free": null,
     "categories": [
       "Music"
@@ -4465,19 +4469,20 @@
     ]
   },
   {
-    "source": "Lower Haight Local",
+    "source": "The Faight",
     "venue": "The Faight",
-    "title": "Open Mic at The Faight",
-    "description": "Bring a song, a poem, or a joke. Free entry, all welcome. (1st & 3rd Tuesdays.)",
+    "title": "Open Mic",
+    "description": "Open Mic at The Faight! Join us upstairs on February 2. Doors and sign-ups at 6pm. Performances begin at 7pm. See you there!",
     "date": "2027-02-02",
     "startMinutes": 1080,
-    "timeLabel": "6:00 PM - 10:00 PM",
-    "url": "https://www.lowerhaightlocal.com/events",
+    "timeLabel": "6 PM",
+    "url": "https://www.thefaight.com/events",
     "free": null,
     "categories": [
       "Community & Social"
     ],
     "alsoIn": [
+      "The Faight",
       "Lower Haight Local"
     ]
   },
@@ -4599,7 +4604,8 @@
       "Music"
     ],
     "alsoIn": [
-      "The Faight"
+      "The Faight",
+      "Lower Haight Local"
     ]
   },
   {
@@ -4619,6 +4625,23 @@
     ],
     "alsoIn": [
       "tiat"
+    ]
+  },
+  {
+    "source": "Lower Haight Local",
+    "venue": "Danny Coyle's",
+    "title": "Trivia at Danny Coyle's",
+    "description": "Test your smarts at Brainstormer Trivia.",
+    "date": "2027-02-03",
+    "startMinutes": 1200,
+    "timeLabel": "8:00 PM - 10:00 PM",
+    "url": "https://www.lowerhaightlocal.com/events",
+    "free": null,
+    "categories": [
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "Lower Haight Local"
     ]
   },
   {
@@ -6099,6 +6122,23 @@
     ]
   },
   {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-03-03",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
     "source": "Madrone Art Bar",
     "venue": "Madrone Art Bar",
     "title": "MADRONE OPEN DECKS",
@@ -6343,7 +6383,7 @@
     "source": "tiat",
     "venue": "tiat",
     "title": "projection mapping workshop: fabric, mylar and frosted surfaces",
-    "description": "nele ponce (ecdysis.exp) builds immersive rooms out of light and soft materials: projection passing through organza, glowing on sheer fabric, scattering off mylar, catching on frosted surfaces. this hands-on workshop is an introduction to her approach to projection mapping, and you'll leave having made a piece with the people around you.\n\nyou'll learn just enough madmapper, the projection mapping software she uses in her installations, to put light where you want it. working in pairs with one projector, you'll map your first surfaces, then move freely between the materials to see how each one catches, diffuses, reflects and casts light. after that, pairs team up into small groups, and each group builds one shared piece across different materials and surfaces, adjusting to each other's light as it comes together. the night ends with a walkthrough of every group's piece.\n\nwhat you'll learn\n\n• how to map video onto surfaces in madmapper\n• how different materials change projected light\n• how to compose a projection piece with others, across different surfaces\n\ndetails\n\n• no experience needed\n• 24 people max. you'll work in pairs, one mini projector per pair, then in groups\n• projectors and materials provided\n• bring a laptop (mac or windows) with the free madmapper demo installed: madmapper.com/download\n\ntickets\n\n• general: $115\n• pay it forward: $140. covers part of a $40 community seat for someone else.\n• a few community tickets at $40 are available for artists, students and anyone for whom cost is a barrier. apply here: https://forms.gle/8vKV1VEgNkGyVsTq6.",
+    "description": "nele ponce (ecdysis.exp) builds immersive rooms out of light and soft materials: projection passing through organza, glowing on sheer fabric, scattering off mylar, catching on frosted surfaces. this hands-on workshop is an introduction to her approach to projection mapping, and you'll leave having made a piece with the people around you.\n\nyou'll learn just enough madmapper, the projection mapping software she uses in her installations, to put light where you want it. working in pairs with one projector, you'll map your first surfaces, then move freely between the materials to see how each one catches, diffuses, reflects and casts light. after that, pairs team up into small groups, and each group builds one shared piece across different materials and surfaces, adjusting to each other's light as it comes together. the night ends with a walkthrough of every group's piece.\n\nwhat you'll learn\n\n• how to map video onto surfaces in madmapper\n• how different materials change projected light\n• how to compose a projection piece with others, across different surfaces\n\ndetails\n\n• no experience needed\n• 24 people max. you'll work in pairs, one mini projector per pair, then in groups\n• projectors and materials provided\n• bring a laptop (mac or windows) with the free madmapper demo installed: madmapper.com/download\n\ntickets\n\n• general: $115\n• pay it forward: $140. covers part of a $40 community seat for someone else.\n• a few community tickets at $40 are available for artists, students and anyone for whom cost is a barrier. apply here: https://forms.gle/8vKV1VEgNkGyVsTq6.\n\nrefunds\n\n• full refund up to 7 days before class\n• 50% back 2–7 days before class\n• no refunds within 48 hours of class\n• got a spot off the waitlist? you can cancel for a full refund within 24 hours of being charged\n• to cancel, just email me",
     "date": "2027-03-15",
     "startMinutes": 1080,
     "timeLabel": "6 PM",
@@ -6406,6 +6446,23 @@
     ],
     "alsoIn": [
       "The Commons"
+    ]
+  },
+  {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-03-17",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
     ]
   },
   {
@@ -6531,6 +6588,41 @@
   {
     "source": "The Commons",
     "venue": "The Commons",
+    "title": "The Commons Public Hours ☕",
+    "description": "",
+    "date": "2027-03-28",
+    "startMinutes": 540,
+    "timeLabel": "9 AM",
+    "url": "https://luma.com/the-6oy4",
+    "free": null,
+    "categories": [
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "The Commons"
+    ]
+  },
+  {
+    "source": "The Commons",
+    "venue": "The Commons",
+    "title": "SF Writing Club",
+    "description": "",
+    "date": "2027-03-28",
+    "startMinutes": 600,
+    "timeLabel": "10 AM",
+    "url": "https://luma.com/the-hxoi",
+    "free": null,
+    "categories": [
+      "Arts & Performance",
+      "Community & Social"
+    ],
+    "alsoIn": [
+      "The Commons"
+    ]
+  },
+  {
+    "source": "The Commons",
+    "venue": "The Commons",
     "title": "Ask a Recruiter | Fireside Chat with Bernadette Lagman | CareerDette",
     "description": "",
     "date": "2027-03-31",
@@ -6629,6 +6721,23 @@
     ],
     "alsoIn": [
       "The Commons"
+    ]
+  },
+  {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-04-07",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
     ]
   },
   {
@@ -6770,6 +6879,23 @@
     ]
   },
   {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-04-21",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
     "source": "The Commons",
     "venue": "The Commons",
     "title": "Ask a Recruiter | Fireside Chat with Bernadette Lagman | CareerDette",
@@ -6856,6 +6982,23 @@
     ]
   },
   {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-05-05",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
     "source": "The Commons",
     "venue": "The Commons",
     "title": "Women's Somatic Practice Lab: rewiring our patterns in love & connection",
@@ -6927,6 +7070,23 @@
   {
     "source": "The Faight",
     "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-05-19",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
+    "source": "The Faight",
+    "venue": "The Faight",
     "title": "Open Mic",
     "description": "Open Mic at The Faight! Doors and sign-ups at 6pm. Performances begin at 7pm. See you there!",
     "date": "2027-06-01",
@@ -6944,6 +7104,23 @@
   {
     "source": "The Faight",
     "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-06-02",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
+    "source": "The Faight",
+    "venue": "The Faight",
     "title": "Open Mic",
     "description": "Open Mic at The Faight! Doors and sign-ups at 6pm. Performances begin at 7pm. See you there!",
     "date": "2027-06-15",
@@ -6953,6 +7130,23 @@
     "free": null,
     "categories": [
       "Community & Social"
+    ],
+    "alsoIn": [
+      "The Faight"
+    ]
+  },
+  {
+    "source": "The Faight",
+    "venue": "The Faight",
+    "title": "The Sound Pour",
+    "description": "Welcome to The Sound Pour / Lower Haight Jazz [& more] and Wine Night! Join us for a night filled with live jazz, funk, neo-soul, and some of the Bay's finest music, delicious wine, and good vibes at The Faight Collective. Get ready to unwind and enjoy the sounds of talented musicians while sipping on your favorite glass of wine.\n\nTickets for each show go on sale when its date appears in the Eventbrite date picker.",
+    "date": "2027-06-16",
+    "startMinutes": 1140,
+    "timeLabel": "7 PM",
+    "url": "https://www.eventbrite.com/e/the-sound-pour-lower-haight-jazz-more-and-wine-night-tickets-1060430880309",
+    "free": null,
+    "categories": [
+      "Music"
     ],
     "alsoIn": [
       "The Faight"
