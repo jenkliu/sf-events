@@ -2,57 +2,6 @@
   {
     "source": "Madrone Art Bar",
     "venue": "Madrone Art Bar",
-    "title": "MACY BLACKMAN",
-    "description": "6-8pm Macy Blackman on the Piano\nNo Cover\nNew Orleans R&B\nHearing Macy Blackman is like stepping into New Orleans in 1955.",
-    "date": "2026-12-31",
-    "startMinutes": 1080,
-    "timeLabel": "6 PM",
-    "url": "https://madroneartbar.com/event/macy-blackman-5-2027-01-21/",
-    "free": true,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "Lower Haight Local",
-    "venue": "Mercury Cafe",
-    "title": "Jazz Night at Mercury Cafe",
-    "description": "Live jazz at Mercury Cafe. Disco night spins at Madrone, too.",
-    "date": "2026-12-31",
-    "startMinutes": 1140,
-    "timeLabel": "7:00 PM - 9:00 PM",
-    "url": "https://www.lowerhaightlocal.com/events",
-    "free": null,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Lower Haight Local"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
-    "title": "NEW YEAR’S EVE 2027 w/ Let’s Go Disco",
-    "description": "NEW YEAR’S EVE 2027\nLet’s Go Disco in San Francisco!\nEnding the year with a bang. Dec 31 we ring in the new year under the disco bomb at Madrone.\nDisco, House and Underground jammers all night long. Countdown, Party Favors and Surprises…\nEarly arrival recommended.\nBe yourself. Dress to dance. Prep to Sweat.\nmotel club presents\nLet’s Go Disco\nNEW YEAR’S EVE 2027\nDec 31\nmadrone\nSan Francisco\ndoors 8pm\nPresale tickets are sold out // $25 at the door\nartwork by @unknownpleathers",
-    "date": "2026-12-31",
-    "startMinutes": 1200,
-    "timeLabel": "8 PM",
-    "url": "https://madroneartbar.com/event/new-years-eve/",
-    "free": false,
-    "categories": [
-      "Music"
-    ],
-    "alsoIn": [
-      "Madrone Art Bar"
-    ]
-  },
-  {
-    "source": "Madrone Art Bar",
-    "venue": "Madrone Art Bar",
     "title": "Max Cowan",
     "description": "Max Cowan takes the piano from the East Bay to New Orleans, and through every funky congregation in between. As co-leader of funk powerhouse Atta Kid, keyboardist for funk pioneer, Zigaboo Modeliste, and longtime collaborator with Otis McDonald, Max’s repertoire tours the B-sides of your soul. 7-9PM",
     "date": "2027-01-01",
@@ -986,6 +935,24 @@
     ],
     "alsoIn": [
       "Wave Collective"
+    ]
+  },
+  {
+    "source": "The Commons",
+    "venue": "The Commons",
+    "title": "🧩 Cognitive Playground #01 — The Art of Observing, Thinking & Communicating",
+    "description": "Let's start this new year with a little curiosity and an evening of thinking together.\n\nAs automation and AI change how we work, learn and create, it’s natural to feel uncertain. How do we decide what to trust, what to learn and what to try next?\n\nCognitive Playground is a recurring gathering where we practice observing, thinking and communicating through games and conversation.\n\nWe’ll explore different ways of thinking, from imagining possibilities to testing a hunch. We’ll ask what makes an argument logical, how to spot common fallacies and when to trust our intuition. We’ll also explore a central question of epistemology — how do we know what we know?\n\nEvery conversation is a chance to practice listening closely and expressing yourself, with or without words. You’re welcome to join in at your own pace.\n\nFriday, January 8 · 5:30–8:00 PM\n\n• 5:30 · Five minutes of optional meditation, then a welcome and introductions at 5:35.\n• 5:45 · Creative thinking\n• 6:00 · Reasoning and judgment\n• 6:15 · Seeing things from different perspectives\n• 7:00 · Break\n• 7:10 · Critical thinking in everyday life\n• 7:35 · Journal privately, then share ideas for future gatherings at 7:45.\n• 7:50 · Open conversation until 8:00.\n\nWhat to bring\n\nBring a notebook and a pencil or pen. Come solo or with a friend. No preparation needed. Afterward, please share what you learned and keep the games a surprise for future guests.\n\nOptional reading\n\n• Critical thinking — Wikipedia\n• Epistemology — Stanford Encyclopedia of Philosophy",
+    "date": "2027-01-08",
+    "startMinutes": 1050,
+    "timeLabel": "5:30 PM",
+    "url": "https://luma.com/the-u7pc",
+    "free": null,
+    "categories": [
+      "Arts & Performance",
+      "Fitness & Wellness"
+    ],
+    "alsoIn": [
+      "The Commons"
     ]
   },
   {
@@ -2373,7 +2340,7 @@
   {
     "source": "The Commons",
     "venue": "The Commons",
-    "title": "A Slow Party #LongeviTEA",
+    "title": "LongeviTEA: A Slow Party",
     "description": "",
     "date": "2027-01-17",
     "startMinutes": 840,
@@ -4300,11 +4267,11 @@
     "source": "The Faight",
     "venue": "The Faight",
     "title": "Matty Chirch Presents [pure joy.] Art & Music",
-    "description": "The Puddles Club art exhibition opens upstairs at 2 PM. Catch D#, Jimmy B (WERD.) and Matty Chirch downstairs from 3–8 PM. All ages. Tickets go on sale soon on Eventbrite.\n\nPowered by Danley Sound. Visuals by Duster’s Electronics.",
+    "description": "The Puddles Club art exhibition opens upstairs at 2 PM. Catch D#, Jimmy B (WERD.) and Matty Chirch downstairs from 3–8 PM. All ages.\n\nPowered by Danley Sound. Visuals by Duster’s Electronics.",
     "date": "2027-01-31",
     "startMinutes": 840,
     "timeLabel": "2 PM",
-    "url": "https://www.thefaight.com/events",
+    "url": "https://www.eventbrite.com/e/matty-chirch-presents-pure-joy-art-music-tickets-2008262325677",
     "free": null,
     "categories": [
       "Music",
@@ -4608,6 +4575,23 @@
     ],
     "alsoIn": [
       "Madrone Art Bar"
+    ]
+  },
+  {
+    "source": "Civic Joy Fund",
+    "venue": "2nd Street & Market Street",
+    "title": "Downtown First Thursday!",
+    "description": "A FREE, all-ages monthly party taking place the first Thursday of every month from 5-10pm in the streets of Downtown San Francisco.",
+    "date": "2027-02-04",
+    "startMinutes": 1020,
+    "timeLabel": "5 PM",
+    "url": "https://www.dftsf.com/",
+    "free": null,
+    "categories": [
+      "Festivals & Markets"
+    ],
+    "alsoIn": [
+      "Civic Joy Fund"
     ]
   },
   {
